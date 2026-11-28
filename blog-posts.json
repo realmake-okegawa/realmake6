@@ -1,5 +1,26 @@
 [
   {
+    "date": "2026-11-29",
+    "category": "現場ブログ",
+    "title": "年末年始の来客に向けたご相談から、和室の壁と襖の工事が決まりました",
+    "body": [
+      "おはようございます☀",
+      "年末年始でお客様が来られるとの事でご相談、見積りを出した案件が昨日の打ち合わせで決まりました😊",
+      "工事は来週になりますが、また進展をアップしていこうと思います✨",
+      "桶川市内、桶川市周辺で年末年始に向けて住まいの何か気になっていることがあるお客様はお気軽にお問い合わせ😊"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-11-29-year-end-washitsu-wall-fusuma-1.jpg",
+        "alt": "「和室の壁と襖を、まとめてきれいに」の文字と、壁塗装・襖の張り替えを紹介する和室のイメージ画像",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-11-29-year-end-washitsu-wall-fusuma-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-11-29-year-end-washitsu-wall-fusuma-1.webp"
+      }
+    ],
+    "slug": "2026-11-29-year-end-washitsu-wall-fusuma"
+  },
+  {
     "date": "2026-11-27",
     "category": "お知らせ",
     "title": "年末年始の来客に向けた和室・トイレ・内窓の工事は、お早めにご相談ください",
