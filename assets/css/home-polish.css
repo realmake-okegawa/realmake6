@@ -38,3 +38,8 @@
   .rm-home .home-blog-card .home-blog-more{display:none}
   .rm-home .home-blog-card:hover,.rm-home .home-blog-card:focus-visible{box-shadow:none;transform:none}
 }
+
+/* 2026-12-01 できる工事の下のリンク */
+.rm-home .budget-entry.home-more-services{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
+.rm-home .budget-entry.home-more-services .outline{margin:0}
+@media (max-width:600px){.rm-home .budget-entry.home-more-services .outline{width:100%;max-width:300px;justify-content:center;text-align:center}}
