@@ -43,6 +43,10 @@ const relatedTargets = {
   shojiInner: ["works/okegawa-shoji-style-inner-window/", "桶川市で障子風の内窓を取り付けた施工事例"],
   smallRepairs: ["small-repairs/", "住まいの小さな修理、どこに頼めばいい？困りごと別の相談先"],
   budgetExterior: ["budget/#budget-exterior", "工事ごとの予算の目安（外壁・屋根・ベランダ防水）"],
+  servicesHub: ["services/", "できる工事の一覧と料金の目安"],
+  houseCleaning: ["services/house-cleaning/", "ハウスクリーニング（エアコン・キッチン・浴室・洗面所）"],
+  budgetAll: ["budget/", "工事ごとの予算の目安"],
+  worksAll: ["works/", "施工事例を見る"],
 };
 const relatedGroups = [
   [["2026-09-04-kumagaya-inner-window-opening"], ["kumagaya"]],
@@ -51,12 +55,12 @@ const relatedGroups = [
     "2026-08-28-window-grille-research", "2026-08-30-shoji-style-inner-window-installation", "2026-09-01-inner-window-installation-ten-windows",
     "2026-09-04-kumagaya-inner-window-opening", "2026-09-08-okegawa-factory-glass-replacement", "2026-09-10-rainy-day-window-grille-installation",
     "2026-09-11-okegawa-inner-window-window-grille-installation", "2026-09-16-shoji-repapering", "2026-09-19-screen-replacement",
-  ], ["innerCost", "smallRepairs", "windows"]],
+  ], ["windowService", "innerCost", "windows"]],
   [["2026-09-21-toilet-holder-iron-bar"], ["smallRepairs", "toilet", "home"]],
-  [["2026-06-08-post-replacement-1", "2026-07-08-room-cleanout-request-1", "2026-07-10-cleanout-complete-1"], ["smallRepairs", "home"]],
+  [["2026-06-08-post-replacement-1", "2026-07-08-room-cleanout-request-1", "2026-07-10-cleanout-complete-1"], ["smallRepairs", "servicesHub", "home"]],
   [["2026-09-05-okegawa-balcony-waterproofing-prep"], ["balconyCost", "exteriorService", "faq"]],
-  [["2026-10-03-higashimatsuyama-inner-window-kitamoto-wave-plate-film"], ["innerCost", "smallRepairs", "windows"]],
-  [["2026-10-09-kitamoto-window-shutter-box"], ["windows", "smallRepairs"]],
+  [["2026-10-03-higashimatsuyama-inner-window-kitamoto-wave-plate-film"], ["windowService", "innerCost", "windows"]],
+  [["2026-10-09-kitamoto-window-shutter-box"], ["windowService", "windows", "smallRepairs"]],
   [["2026-11-11-okegawa-screen-repair-price"], ["windowService", "budgetInterior", "screenPickup"]],
   [["2026-11-12-okegawa-exterior-painting-cost"], ["exteriorService", "worksExterior", "paintPrice"]],
   [["2026-11-13-okegawa-roof-painting-cost"], ["roofService", "iwatsukiRoof", "paintPrice"]],
@@ -64,17 +68,24 @@ const relatedGroups = [
   [["2026-11-13-okegawa-inner-window-cost"], ["windowService", "kumagaya", "shojiInner"]],
 ];
 // 個別に決めていない記事は、内容から工事ページへの案内を自動で付ける（読んだ人を工事の説明・費用・事例へ）。
-// タイトルを優先して判定し、日々のこと・地域活動の記事には付けない。
+// タイトルを優先して判定する。日々のこと・地域活動の記事はタイトルだけで判定し、当てはまらなければ工事の一覧だけを付ける。
+// どれにも当てはまらない記事には、工事の一覧・予算の目安・施工事例を付ける。
 const autoTopics = [
   ["innerWindow", /内窓/, ["innerCost", "windowService", "windows"]],
   ["window", /網戸|内窓|障子|面格子|ガラス|雨戸|サッシ/, ["windowService", "smallRepairs", "windows"]],
-  ["interior", /トイレ|キッチン|クロス|壁紙|内装|洗面|浴室|お風呂|給湯|木枠/, ["interiorService", "smallRepairs", "budgetInterior"]],
+  ["interior", /トイレ|キッチン|クロス|壁紙|内装|洗面|浴室|お風呂|給湯|木枠|和室|襖|ふすま/, ["interiorService", "smallRepairs", "budgetInterior"]],
   ["balcony", /防水|トップコート/, ["balconyCost", "exteriorService", "worksExterior"]],
   ["roof", /屋根|棟板金|瓦/, ["roofService", "roofCost", "worksExterior"]],
+  ["smallRepair", /表札|ポスト|ホルダー|手すり/, ["smallRepairs", "servicesHub", "home"]],
+  ["cleaning", /カビ|除湿|湿気|ハウスクリーニング/, ["houseCleaning", "servicesHub", "smallRepairs"]],
   ["exterior", /外壁|塗装|塗り替え|コーキング|シーリング|防水|笠木|破風|雨樋|軒天|サビ止め|ケレン|トップコート|高圧洗浄|足場|付帯部|上塗り|中塗り|下塗り|養生|雨漏り/, ["exteriorService", "paintCost", "worksExterior"]],
 ];
 const autoRelatedKeys = (post) => {
-  if (!post || ["日々のこと", "地域活動"].includes(post.category)) return [];
+  if (!post) return [];
+  if (["日々のこと", "地域活動"].includes(post.category)) {
+    const hit = autoTopics.find(([, pattern]) => pattern.test(post.title || ""));
+    return hit ? hit[2] : ["servicesHub"];
+  }
   // 記事の最後によく入る「外壁塗装・屋根塗装の塗り替え工事をお考えの方は…」などの決まり文句は判定に使わない
   const body = (Array.isArray(post.body) ? post.body : [post.body || ""]).join("\n")
     .split(/\n/).filter((line) => !/外壁塗装・屋根塗装/.test(line)).join(" ");
@@ -82,7 +93,7 @@ const autoRelatedKeys = (post) => {
     const hit = autoTopics.find(([, pattern]) => pattern.test(text));
     if (hit) return hit[2];
   }
-  return [];
+  return ["servicesHub", "budgetAll", "worksAll"];
 };
 const relatedLinks = (slug, post) => {
   let keys = relatedGroups.filter(([slugs]) => slugs.includes(slug)).flatMap(([, targets]) => targets);
@@ -170,7 +181,7 @@ function header(relativePath) {
 }
 
 function footer(relativePath) {
-  return `  <footer class="sitefoot"><div class="wrap"><a href="${relativePath}index.html">ホーム</a><a href="${relativePath}services/exterior-painting/index.html">外壁塗装</a><a href="${relativePath}services/roof-painting/index.html">屋根塗装</a><a href="${relativePath}works/index.html">施工事例</a><a href="${relativePath}company/index.html">代表・会社情報</a><a href="${relativePath}faq/index.html">FAQ</a><a href="${relativePath}area/okegawa/index.html">桶川市</a><div class="cp">Real Make（リアルメイク）／埼玉県桶川市上日出谷南2-1-19／090-1434-0189</div></div></footer>`;
+  return `  <footer class="sitefoot"><div class="wrap"><a href="${relativePath}index.html">ホーム</a><a href="${relativePath}services/exterior-painting/index.html">外壁塗装</a><a href="${relativePath}services/roof-painting/index.html">屋根塗装</a><a href="${relativePath}services/interior-reform/index.html">内装リフォーム</a><a href="${relativePath}services/window-reform/index.html">窓まわりの工事</a><a href="${relativePath}services/kitchen-reform/index.html">キッチンリフォーム</a><a href="${relativePath}services/toilet-reform/index.html">トイレリフォーム</a><a href="${relativePath}services/house-cleaning/index.html">ハウスクリーニング</a><a href="${relativePath}small-repairs/index.html">小さな修理</a><a href="${relativePath}services/index.html">工事の一覧</a><a href="${relativePath}works/index.html">施工事例</a><a href="${relativePath}company/index.html">代表・会社情報</a><a href="${relativePath}faq/index.html">FAQ</a><a href="${relativePath}area/okegawa/index.html">桶川市</a><div class="cp">Real Make（リアルメイク）／埼玉県桶川市上日出谷南2-1-19／090-1434-0189</div></div></footer>`;
 }
 
 function head({ title, description, canonical, relativePath, data, ogImage = defaultOgImage, type = "website" }) {
