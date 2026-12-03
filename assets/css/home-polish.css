@@ -43,3 +43,25 @@
 .rm-home .budget-entry.home-more-services{display:flex;flex-wrap:wrap;justify-content:center;gap:10px}
 .rm-home .budget-entry.home-more-services .outline{margin:0}
 @media (max-width:600px){.rm-home .budget-entry.home-more-services .outline{width:100%;max-width:300px;justify-content:center;text-align:center}}
+
+/* 2026-12-03 たくや様のクチコミ（写真つき・全文） */
+.rm-home .reviews .review-feature{margin:8px 0 16px;padding:26px 28px;background:#fff;border:1px solid #dce3e0;border-radius:10px}
+.rm-home .reviews .review-feature-head{display:flex;align-items:center;gap:16px;margin-bottom:16px}
+.rm-home .reviews .review-feature-head img{width:88px;height:88px;border-radius:50%;object-fit:cover;flex:none;border:3px solid #f6f3ec}
+.rm-home .reviews .review-feature-head p{margin:0}
+.rm-home .reviews .review-feature-stars{color:#e3a008;letter-spacing:.1em;font-size:15px}
+.rm-home .reviews .review-feature-name{color:#123654;font-size:19px;font-weight:800}
+.rm-home .reviews .review-feature-meta{color:#5b6d78;font-size:13px}
+.rm-home .reviews .review-feature-body p,.rm-home .reviews .review-feature-more p{margin:0 0 12px;color:#18374e;font-size:16px;line-height:1.95}
+.rm-home .reviews .review-feature-more summary{display:inline-block;cursor:pointer;color:#1d625b;font-weight:700;padding:6px 0;list-style:none}
+.rm-home .reviews .review-feature-more summary::-webkit-details-marker{display:none}
+.rm-home .reviews .review-feature-more summary::after{content:" ↓"}
+.rm-home .reviews .review-feature-more[open] summary{display:none}
+.rm-home .reviews .review-feature-note{margin:8px 0 0;color:#6f7d86;font-size:12.5px}
+.rm-home .reviews .review-list.is-two{grid-template-columns:repeat(2,minmax(0,1fr))}
+@media (max-width:600px){
+  .rm-home .reviews .review-feature{padding:20px 18px}
+  .rm-home .reviews .review-feature-head img{width:72px;height:72px}
+  .rm-home .reviews .review-feature-body p,.rm-home .reviews .review-feature-more p{font-size:15.5px}
+  .rm-home .reviews .review-list.is-two{grid-template-columns:1fr}
+}
