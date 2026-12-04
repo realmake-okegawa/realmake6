@@ -65,3 +65,4 @@
   .rm-home .reviews .review-feature-body p,.rm-home .reviews .review-feature-more p{font-size:15.5px}
   .rm-home .reviews .review-list.is-two{grid-template-columns:1fr}
 }
+.rm-home .reviews .review-feature-case{display:inline-flex;align-items:center;min-height:44px;margin-top:6px;color:#1d625b;font-weight:700;text-decoration:underline;text-underline-offset:3px}
