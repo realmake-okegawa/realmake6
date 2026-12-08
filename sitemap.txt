@@ -1,5 +1,6 @@
 https://realmake-okegawa.github.io/realmake6/services/
 https://realmake-okegawa.github.io/realmake6/services/exterior-painting/
+https://realmake-okegawa.github.io/realmake6/services/exterior-painting/spring/
 https://realmake-okegawa.github.io/realmake6/services/house-cleaning/
 https://realmake-okegawa.github.io/realmake6/services/interior-reform/
 https://realmake-okegawa.github.io/realmake6/services/kitchen-reform/
