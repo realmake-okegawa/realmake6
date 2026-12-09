@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-10",
+    "category": "現場ブログ",
+    "title": "桶川市で和室の京壁塗装工事が始まりました。エアコンの取り外し・養生・下塗り1回目まで",
+    "body": [
+      "おはようございます！",
+      "昨日から桶川市内で内装、和室の京壁塗装工事が始まりました💪🏼\n昨日はエアコンの取り外し、養生、下塗り1回目まで行いました！",
+      "下塗り2回目を塗りたかったのですが、☔️の影響で乾きが悪く断念💦\n今日も続きをやっていきたいと思います😊"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-1.jpg",
+        "alt": "和室の窓と障子をビニールとテープで覆い、塗料がつかないように養生したところ",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-1.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-2.jpg",
+        "alt": "工事前の和室。エアコンと窓のある面の京壁",
+        "src": "assets/optimized/blog/full/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-2.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-2.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-3.jpg",
+        "alt": "工事前の和室。京壁と障子、押入れの襖",
+        "src": "assets/optimized/blog/full/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-3.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-3.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-4.jpg",
+        "alt": "京壁に下塗りを塗り始めたところ。天井との境目をテープで養生している",
+        "src": "assets/optimized/blog/full/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-4.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-4.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-5.jpg",
+        "alt": "養生を終えた和室の窓まわり",
+        "src": "assets/optimized/blog/full/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-5.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-10-okegawa-washitsu-kyokabe-painting-start-5.webp"
+      }
+    ],
+    "slug": "2026-12-10-okegawa-washitsu-kyokabe-painting-start"
+  },
+  {
     "date": "2026-12-08",
     "category": "お知らせ",
     "title": "雨続きの部屋干しは、湿気にご注意ください。結露・カビを防ぐ今日からできる対策",
