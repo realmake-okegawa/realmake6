@@ -1,5 +1,37 @@
 [
   {
+    "date": "2026-12-13",
+    "category": "現場ブログ",
+    "title": "和室の壁の上塗りと、お客様からお預かりした襖の張り替えを行いました",
+    "body": [
+      "おはようございます☀️",
+      "昨日は上塗りをして、空き時間でお客様からお預かりしている襖を張りました💪🏼\n本日は枠を戻してお客様宅へ納品に行く予定です😊",
+      "最後に完工写真を撮ってまたアップできたらと思います✨"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-12-13-washitsu-wall-topcoat-fusuma-1.jpg",
+        "alt": "枠を外して、無地のふすま紙に張り替えた襖",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-12-13-washitsu-wall-topcoat-fusuma-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-13-washitsu-wall-topcoat-fusuma-1.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-13-washitsu-wall-topcoat-fusuma-2.jpg",
+        "alt": "花の柄のふすま紙に張り替えた襖2枚",
+        "src": "assets/optimized/blog/full/blog/2026-12-13-washitsu-wall-topcoat-fusuma-2.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-13-washitsu-wall-topcoat-fusuma-2.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-13-washitsu-wall-topcoat-fusuma-3.jpg",
+        "alt": "和室の壁に、ローラーで上塗りをしているところ",
+        "src": "assets/optimized/blog/full/blog/2026-12-13-washitsu-wall-topcoat-fusuma-3.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-13-washitsu-wall-topcoat-fusuma-3.webp"
+      }
+    ],
+    "slug": "2026-12-13-washitsu-wall-topcoat-fusuma"
+  },
+  {
     "date": "2026-12-10",
     "category": "現場ブログ",
     "title": "桶川市で和室の京壁塗装工事が始まりました。エアコンの取り外し・養生・下塗り1回目まで",
