@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-14",
+    "category": "現場ブログ",
+    "title": "桶川市の和室が完工しました。京壁の塗装とふすまの張り替えで、明るいお部屋に",
+    "body": [
+      "おはようございます☀️",
+      "先日からご紹介していた桶川市の和室の工事が、完工しました✨\n茶色く黒ずんでいた京壁（和室の塗り壁）を明るい色に塗り、しみや手あとが目立っていたふすまも張り替えています。",
+      "柱や天井の木の部分は、塗料がつかないように覆って、元の色のまま残しました☝🏼\n和室のつくりはそのままで、お部屋がぐっと明るくなりました😊",
+      "▼料金の目安（税込・2026年12月時点）\n・京壁の塗装：132,000円〜\n・ふすまの張り替え：1枚 5,500円〜\nお部屋の広さ、壁の状態、ふすまの大きさと紙の種類で変わります。",
+      "壁だけ、ふすま1枚だけのご相談も大丈夫です👌🏼\nお部屋全体と、気になるところの写真をLINEで送ってください📱",
+      "施工前と施工後の写真、工程の記録は、写真の下の「関連するページ」にある施工事例からご覧いただけます👇🏼",
+      "桶川市・北本市・上尾市周辺の住まいのご相談は、Real Make（リアルメイク）へ🏠\n現地調査・お見積りは無料です。"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-1.jpg",
+        "alt": "施工前の茶色く黒ずんだ和室と、京壁を塗装してふすまを張り替えた施工後の和室を左右に並べた画像。京壁の塗装132,000円〜、ふすま1枚5,500円〜（税込の目安）の文字入り",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-1.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-2.jpg",
+        "alt": "京壁を明るい色に塗り、ふすまを張り替えた桶川市の和室",
+        "src": "assets/optimized/blog/full/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-2.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-2.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-3.jpg",
+        "alt": "花の柄と無地のふすま紙に張り替えた、押入れと天袋のふすま",
+        "src": "assets/optimized/blog/full/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-3.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete-3.webp"
+      }
+    ],
+    "slug": "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete"
+  },
+  {
     "date": "2026-12-13",
     "category": "現場ブログ",
     "title": "和室の壁の上塗りと、お客様からお預かりした襖の張り替えを行いました",

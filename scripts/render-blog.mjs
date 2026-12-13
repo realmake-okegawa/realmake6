@@ -47,6 +47,7 @@ const relatedTargets = {
   houseCleaning: ["services/house-cleaning/", "ハウスクリーニング（エアコン・キッチン・浴室・洗面所）"],
   budgetAll: ["budget/", "工事ごとの予算の目安"],
   worksAll: ["works/", "施工事例を見る"],
+  washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
   [["2026-09-04-kumagaya-inner-window-opening"], ["kumagaya"]],
@@ -66,6 +67,7 @@ const relatedGroups = [
   [["2026-11-13-okegawa-roof-painting-cost"], ["roofService", "iwatsukiRoof", "paintPrice"]],
   [["2026-11-13-okegawa-balcony-waterproofing-cost"], ["exteriorService", "balconyPrep", "budgetExterior"]],
   [["2026-11-13-okegawa-inner-window-cost"], ["windowService", "kumagaya", "shojiInner"]],
+  [["2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete"], ["washitsuCase", "interiorService", "budgetInterior"]],
 ];
 // 個別に決めていない記事は、内容から工事ページへの案内を自動で付ける（読んだ人を工事の説明・費用・事例へ）。
 // タイトルを優先して判定する。日々のこと・地域活動の記事はタイトルだけで判定し、当てはまらなければ工事の一覧だけを付ける。
