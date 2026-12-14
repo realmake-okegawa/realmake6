@@ -32,7 +32,7 @@
 ## 工事別ページ
 
 - [できる工事の一覧と料金の目安](https://realmake-okegawa.github.io/realmake6/services/)
-- [外壁塗装](https://realmake-okegawa.github.io/realmake6/services/exterior-painting/)
+- [外壁塗装](https://realmake-okegawa.github.io/realmake6/exterior-painting/)
 - [屋根塗装](https://realmake-okegawa.github.io/realmake6/services/roof-painting/)
 - [内装リフォーム](https://realmake-okegawa.github.io/realmake6/services/interior-reform/)
 - [キッチンリフォーム](https://realmake-okegawa.github.io/realmake6/services/kitchen-reform/)

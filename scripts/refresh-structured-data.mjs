@@ -12,7 +12,7 @@ const staticPages = [
   "works/okegawa-sakata-black/index.html",
   "works/okegawa-kawatagaya-clear/index.html",
   "works/okegawa-kamogawa-bluegray/index.html",
-  "services/exterior-painting/index.html",
+  "exterior-painting/index.html",
   "services/roof-painting/index.html",
   "price/index.html",
   "company/index.html",
@@ -102,7 +102,7 @@ function faqData(html) {
 }
 
 const servicePages = new Map([
-  ["services/exterior-painting/index.html", {
+  ["exterior-painting/index.html", {
     name: "外壁塗装",
     description: "外壁の色あせ、ひび割れ、チョーキング、コーキングの劣化を確認し、高圧洗浄・下地補修・3回塗りで行う外壁塗装サービスです。",
   }],

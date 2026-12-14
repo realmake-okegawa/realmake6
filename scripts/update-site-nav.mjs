@@ -16,7 +16,7 @@ const pages = [
   { file: "price/index.html", root: "../", current: "price" },
   { file: "reason/index.html", root: "../", current: "reason" },
   { file: "reviews/index.html", root: "../", current: "reason" },
-  { file: "services/exterior-painting/index.html", root: "../../", current: "exterior" },
+  { file: "exterior-painting/index.html", root: "../../", current: "exterior" },
   { file: "services/roof-painting/index.html", root: "../../", current: "roof" },
   { file: "support/index.html", root: "../", current: "reason" },
   { file: "works/index.html", root: "../", current: "works" },
