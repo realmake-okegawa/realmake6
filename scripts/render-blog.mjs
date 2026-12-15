@@ -2,6 +2,7 @@ import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
+import { sitemapExclusionReason } from "./sitemap-pages.mjs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const siteUrl = "https://realmake-okegawa.github.io/realmake6";
@@ -323,10 +324,10 @@ function sitemap(posts) {
     "google324b4de955c06238.html",
     "okegawa.html",
   ]);
+  const urlFor = (file) => file === "index.html" ? `${siteUrl}/` : file.endsWith("/index.html") ? `${siteUrl}/${file.slice(0, -"index.html".length)}` : `${siteUrl}/${file}`;
   const urls = collectHtml(root).map((file) => path.relative(root, file).split(path.sep).join("/"))
     .filter((file) => !legacy.has(file) && file !== "takeoff.html" && !excluded.has(file) && !file.startsWith("design-proposals/"))
-    .filter((file) => !/<meta name="robots" content="noindex/.test(fs.readFileSync(path.join(root, file), "utf8"))).sort();
-  const urlFor = (file) => file === "index.html" ? `${siteUrl}/` : file.endsWith("/index.html") ? `${siteUrl}/${file.slice(0, -"index.html".length)}` : `${siteUrl}/${file}`;
+    .filter((file) => !sitemapExclusionReason(fs.readFileSync(path.join(root, file), "utf8"), urlFor(file))).sort();
   return `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n${urls.map((file) => {
     const url = urlFor(file);
     const lastmod = postDates.get(file) || existingDates.get(url);
@@ -366,5 +367,7 @@ for (const [oldSlug, newSlug] of legacyRedirects) {
   fs.mkdirSync(path.dirname(output), { recursive: true });
   fs.writeFileSync(output, legacyRedirect(newSlug));
 }
-fs.writeFileSync(path.join(root, "sitemap.xml"), sitemap(posts));
+const sitemapXml = sitemap(posts);
+fs.writeFileSync(path.join(root, "sitemap.xml"), sitemapXml);
+fs.writeFileSync(path.join(root, "sitemap.txt"), [...sitemapXml.matchAll(/<loc>([^<]+)<\/loc>/g)].map(([, url]) => url).join("\n") + "\n");
 console.log(`Rendered ${posts.length} canonical blog posts, 3 legacy redirects, and sitemap.xml.`);
