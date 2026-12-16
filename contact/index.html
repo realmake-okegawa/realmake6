@@ -58,8 +58,64 @@
       <p class="lead">小さな修繕から外壁・屋根塗装まで、まだ工事内容が決まっていなくても大丈夫です。</p>
       <div class="consult-line-box">
         <p class="consult-line-label">LINEは、こんな一言からで大丈夫です</p>
-        <p class="consult-line-example"><span>「桶川市です。</span><br><span>網戸1枚の張り替えを</span><span>相談したいです。」</span></p>
-        <p class="consult-line-note">お住まいの市と、気になっていることをお送りいただくだけで大丈夫です。写真はあればで大丈夫です。</p>
+        <p class="consult-line-note">写真はなくても大丈夫です。例文の市町村や枚数は、LINEに貼り付けてから変えられます。</p>
+        <div id="line-templates">
+          <label for="work-type">相談したい工事</label>
+          <select id="work-type" hidden>
+            <option value="桶川市です。網戸を1枚張り替えたいです。引き取りも含めていくらになりますか？">網戸・障子</option>
+            <option value="桶川市です。寝室の窓の結露に困っています。内窓を付けられるか見てもらえますか？">内窓・結露</option>
+            <option value="桶川市です。外壁のひび割れが気になります。部分的に直せるか相談したいです。">外壁・屋根</option>
+            <option value="桶川市です。ベランダの床が傷んでいます。防水が必要か見てもらえますか？">ベランダ防水</option>
+            <option value="桶川市です。和室の壁とふすまをきれいにしたいです。費用の目安を教えてください。">内装・和室</option>
+            <option value="桶川市です。トイレの交換を考えています。工事費を含めた金額を相談したいです。">水まわり</option>
+            <option value="桶川市です。キッチンの掃除をお願いしたいです。料金と空いている日を教えてください。">ハウスクリーニング</option>
+            <option value="桶川市です。家の中で気になるところがあります。小さな修理でもお願いできますか？">小さな修理・その他</option>
+          </select>
+          <p class="consult-line-example" id="line-text" tabindex="0">桶川市です。網戸を1枚張り替えたいです。引き取りも含めていくらになりますか？</p>
+          <button type="button" hidden>この例文をコピー</button>
+          <span role="status"></span>
+        </div>
+        <style>
+        #line-templates{margin-top:14px;text-align:left}
+        #line-templates label{font-weight:bold;display:none}
+        #line-templates.ready label{display:block}
+        #line-templates select,#line-templates button{font:inherit;font-weight:bold;color:#174f49;background:white;border:1px solid #1d625b;border-radius:5px;padding:10px;min-height:46px;width:100%;margin:7px 0}
+        #line-templates button{cursor:pointer}
+        #line-templates button:hover{background:#eff6f3}
+        #line-templates :focus-visible{outline:3px solid #12324b;outline-offset:2px}
+        #line-templates [role=status]:not(:empty){display:block;color:#174f49;font-weight:bold}
+        </style>
+        <script>
+        (function(){
+          const box = document.getElementById('line-templates');
+          const select = box.querySelector('select');
+          const text = box.querySelector('p');
+          const copy = box.querySelector('button');
+          const status = box.querySelector('[role=status]');
+          function update(){
+            text.textContent = select.value;
+            status.textContent = '';
+          }
+          select.addEventListener('change', update);
+          copy.addEventListener('click', async function(){
+            const value = text.textContent;
+            try {
+              await navigator.clipboard.writeText(value);
+              if (value === text.textContent) status.textContent = 'コピーしました。LINEの入力欄に貼り付けてください。';
+            } catch {
+              const range = document.createRange();
+              range.selectNodeContents(text);
+              const selection = window.getSelection();
+              selection.removeAllRanges();
+              selection.addRange(range);
+              status.textContent = '例文を選択しました。端末の「コピー」をお使いください。';
+            }
+          });
+          update();
+          select.hidden = copy.hidden = false;
+          box.classList.add('ready');
+        })();
+        </script>
         <a class="consult-line-btn" href="https://lin.ee/sEbKJ6O" target="_blank" rel="noopener" data-ga-location="contact_top"><small>写真がなくてもOK</small><b>LINEで相談する　→</b></a>
         <p class="consult-line-reply">LINEはその日のうちにお返事します。</p>
       </div>
@@ -77,7 +133,7 @@
       <div class="contact-reassurance" aria-label="お問い合わせ時の安心材料">
         <span>現地調査・お見積り無料</span><span>しつこい営業はしません</span><span>LINEはその日のうちにお返事</span>
       </div>
-      <div class="consult-steps" aria-label="ご相談のあとの流れ"><p class="consult-steps-title">相談したら、どうなるの？</p><ol><li><b>LINEで写真と一言を送る</b><span>お電話でも大丈夫です。</span></li><li><b>代表の大川がお返事します</b><span>LINEはその日のうちにお返事します。お電話は大川が出ます。出られないときは折り返します。</span></li><li><b><i>必要なときだけ、</i><i>現地を無料で確認</i></b><span>お見積りを見て、お断りいただいても大丈夫です。</span></li></ol></div>
+      <div class="consult-steps" aria-label="ご相談のあとの流れ"><p class="consult-steps-title">相談したら、どうなるの？</p><ol><li><b>LINEで一言送る</b><span>写真は任意です。お電話でも大丈夫です。</span></li><li><b>代表の大川がお返事します</b><span>LINEはその日のうちにお返事します。お電話は大川が出ます。出られないときは折り返します。</span></li><li><b><i>必要なときだけ、</i><i>現地を無料で確認</i></b><span>お見積りを見て、お断りいただいても大丈夫です。</span></li></ol></div>
       <h2 class="t" id="contact-form-title">フォームで相談する</h2>
       <p>ご都合のよいタイミングでお送りください。内容を確認後、代表の大川からご連絡します。</p>
       <p class="contact-form-help">フォーム内に当てはまる工事がない場合は「その他」を選び、内容欄に気になる場所や状況をご記入ください。写真でのご相談は<a href="https://lin.ee/sEbKJ6O" target="_blank" rel="noopener">LINE</a>が便利です。</p>

@@ -26,6 +26,7 @@
     kitchenCost: { href: './services/kitchen-reform/#estimate', title: 'キッチンリフォームの費用の確認ポイント', text: '費用が決まる要素と、見積りで確認することをまとめています。' },
     toilet: { href: './services/toilet-reform/', title: 'トイレリフォーム', text: '便器の交換から、壁や床、手すりの設置まで。' },
     toiletCost: { href: './services/toilet-reform/#estimate', title: 'トイレリフォームの費用の確認ポイント', text: '費用が決まる要素と、見積りで確認することをまとめています。' },
+    innerWindow: { href: './services/inner-window/', title: '内窓の費用と結露対策', text: '桶川市と熊谷市の取付け例を写真と工事費で比較できます。' },
     worksWindows: { href: './works/?type=windows#works-list', title: '窓まわりの施工事例', text: '内窓・網戸・面格子などの工事を掲載しています。' },
     kumagaya: { href: './works/kumagaya-inner-window/', title: '内窓19ヶ所の施工事例', text: '工事費約200万円のうち、約70万円に補助金を活用した例です。' },
     worksHome: { href: './works/?type=home#works-list', title: '小さな修理の施工事例', text: '障子の張り替え、ポスト交換、トイレの小物の取付けなど。' },
@@ -72,9 +73,9 @@
       }[q3] || ['kitchen', 'toilet', 'faq'];
     } else if (q1 === 'windows') {
       cards = {
-        cost: ['budgetInterior', 'kumagaya', 'worksWindows'],
-        vendor: ['worksWindows', 'reviews', 'company']
-      }[q3] || ['worksWindows', 'kumagaya', 'faq'];
+        cost: ['budgetInterior', 'innerWindow', 'worksWindows'],
+        vendor: ['worksWindows', 'innerWindow', 'reviews']
+      }[q3] || ['worksWindows', 'innerWindow', 'faq'];
       contact = 'primary';
     } else if (q1 === 'small') {
       messages.push('小さなことでも大丈夫です。まずは困っていることを教えてください。');

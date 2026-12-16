@@ -40,7 +40,8 @@ const relatedTargets = {
   roofCost: ["blog/2026-11-13-okegawa-roof-painting-cost/", "桶川市で屋根塗装をするといくら？費用の目安と、塗装が必要な屋根"],
   balconyCost: ["blog/2026-11-13-okegawa-balcony-waterproofing-cost/", "桶川市でベランダ防水を頼むといくら？費用の目安と点検したいサイン"],
   balconyPrep: ["blog/2026-09-05-okegawa-balcony-waterproofing-prep/", "床が浮いていたベランダの、シートの撤去と下地処理の記録"],
-  innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、12月末までの国の補助金"],
+  innerService: ["services/inner-window/", "内窓の費用と施工写真・補助金の確認方法"],
+  innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、2026年の国の補助金"],
   shojiInner: ["works/okegawa-shoji-style-inner-window/", "桶川市で障子風の内窓を取り付けた施工事例"],
   grilleCase: ["works/okegawa-kawatagaya-window-grille/", "桶川市川田谷の面格子の取付け写真と費用"],
   shutterCase: ["works/kitamoto-shutter-box/", "北本市の防犯対策（2階の窓4か所にシャッターボックスを設置）"],
@@ -125,6 +126,9 @@ const relatedLinks = (slug, post) => {
   let keys = relatedGroups.filter(([slugs]) => slugs.includes(slug)).flatMap(([, targets]) => targets);
   if (!keys.length) keys = [...autoRelatedKeys(post)];
   else if (slug.includes("okegawa")) keys.push("okegawa");
+  if (/inner-window|condensation|dehumidification/.test(slug) || /内窓|結露/.test(post.title)) {
+    keys = ["innerService", ...keys.filter(key => key !== "windowService")];
+  }
   return [...new Set(keys)].filter((key) => !relatedTargets[key][0].includes(slug)).slice(0, 3).map((key) => relatedTargets[key]);
 };
 
