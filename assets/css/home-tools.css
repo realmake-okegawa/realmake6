@@ -1,0 +1,37 @@
+.rm-home .hero.hero-c .quick-tools {
+  display:grid; grid-template-columns:1fr 1fr; gap:10px;
+  max-width:480px; margin-top:14px;
+}
+.rm-home .quick-tools a {
+  display:flex; justify-content:center; align-items:center; gap:6px;
+  min-height:50px; padding:6px; text-align:center;
+  font-size:16px; font-weight:700; line-height:1.5; text-decoration:none;
+  background:#1d625b; color:white; border:1px solid #1d625b; border-radius:12px;
+}
+.rm-home .quick-tools a+a {background:white; color:#1d625b}
+.rm-home .quick-tools a:hover {background:#174f49; color:white}
+.rm-home #home-guide {scroll-margin-top:82px}
+.rm-home #home-guide-title {color:#1d625b}
+.rm-home .paint-tools {background:#10344b; color:white; padding:clamp(34px,5vw,68px) 0}
+.paint-tools .wrap {display:grid; grid-template-columns:1fr 1.15fr; gap:5%; align-items:center}
+.rm-home .paint-tools h2 {color:white; font-size:clamp(24px,3vw,38px); line-height:1.45; margin:8px 0 14px}
+.rm-home .paint-tools p {color:white; margin:0; line-height:1.8; font-size:17px}
+.rm-home .paint-tools .paint-label {font-size:15px; font-weight:700; color:#ade6d6}
+.paint-tools a {color:inherit; text-underline-offset:4px; text-decoration:underline}
+.paint-tools .paint-estimate {display:inline-block; padding:14px 0; font-weight:700}
+.rm-home .paint-tools .paint-other {font-size:15px}
+.rm-home .paint-example {display:block; padding:12px; border-radius:18px; background:white; color:#123654; text-decoration:none; text-align:center; font-weight:700}
+.paint-pair {display:grid; grid-template-columns:1fr 1fr; gap:8px; font-size:15px; line-height:2.4}
+.paint-pair span {overflow:hidden; border-radius:10px}
+.paint-pair img {display:block; width:100%; height:auto; transform:scale(1.09); transform-origin:50% 100%; margin-bottom:4px}
+.paint-try {display:block; background:#1d625b; border-radius:10px; padding:12px 3px; color:white; font-size:17px}
+.paint-example:hover .paint-try {background:#174f49}
+.rm-home :is(.quick-tools,.paint-tools) a:focus-visible {outline:3px solid #ffbf47; outline-offset:3px;box-shadow:0 0 0 3px #123654}
+@media(max-width:800px){
+  .paint-tools .wrap {grid-template-columns:1fr; gap:20px}
+  .rm-home .hero.hero-c .quick-tools {gap:6px}
+  .rm-home .quick-tools a {font-size:15px; gap:3px; padding:4px; letter-spacing:-.025em}
+}
+@media(max-width:359px){
+  .rm-home .hero.hero-c .quick-tools {grid-template-columns:1fr}
+}

@@ -22,6 +22,7 @@
   <link rel="stylesheet" href="./assets/css/home-polish.css?v=20261204">
   <script async src="https://www.googletagmanager.com/gtag/js?id=G-PCG1M6JXX0"></script>
   <script src="./assets/js/site-analytics.js"></script>
+  <link rel="stylesheet" href="./assets/css/home-tools.css?v=20261220">
 </head>
 <body class="rm-home rm-reform rm-ivory-home">
   <div class="trust"><div class="wrap"><a class="trust-rating" href="./reviews/"><span aria-hidden="true">★★★★★</span> 5.0 Googleクチコミ24件</a>　｜　職人歴24年以上<span class="trust-extra">　｜　見積り無料・LINE相談OK</span></div></div>
@@ -44,7 +45,10 @@
         <p class="hero-tags"><span class="kicker-area">北本市・上尾市周辺も対応</span><b class="kicker-free">見積り無料</b></p>
         <p class="hero-lead"><span>外壁・屋根塗装から、</span><span>内装・水まわり・小さな修繕、</span><span>網戸の張り替えまで。</span></p>
         <a class="hero-check" href="./check/" data-ga-location="home_hero_check">急いだほうがいい？ 「これ、大丈夫？」早見表 <span aria-hidden="true">→</span></a>
-        <a class="hero-budget" href="./budget/">予算の目安を見る <span aria-hidden="true">→</span></a>
+        <div class="quick-tools">
+          <a href="./budget/" data-ga-location="home_hero_budget">予算の目安を見る <span aria-hidden="true">→</span></a>
+          <a href="#home-guide" data-ga-location="home_hero_guide">3つの質問ガイド <span aria-hidden="true">↓</span></a>
+        </div>
         <div class="hero-owner">
           <img src="./assets/web/site/owner-hero.jpg" width="480" height="640" alt="Real Make 代表の大川亮太">
           <div><span class="hero-owner-role">代表</span><span class="hero-owner-name">大川 亮太</span><p>ご相談は、<span>大川がうかがいます。</span><small>じっくり聞いて、<span>一緒に考え、</span><span>納得のいく結果まで。</span></small></p></div>
@@ -61,8 +65,8 @@
 
     <section class="home-guide" id="home-guide" aria-labelledby="home-guide-title" data-ga-location="home_guide"><div class="wrap"><div class="guide-box">
       <div class="guide-head">
-        <h2 id="home-guide-title">何から見ればいいか迷ったら、<br>3つだけ教えてください。</h2>
-        <p>今のお悩みに合わせて、<br class="sp">見るページをご案内します。</p>
+        <h2 id="home-guide-title">3つの質問ガイド</h2>
+        <p>どこに頼めばいいか迷ったら、今のお悩みを選んでください。回答に合ったページをご案内します。</p>
         <p class="guide-note">約20秒・名前や電話番号の入力はありません</p>
       </div>
       <div class="guide-panel">
@@ -151,7 +155,24 @@
       <p class="budget-entry home-more-services" data-ga-location="home_services_more"><a class="outline" href="./services/">すべての工事と料金の目安　→</a><a class="outline" href="./small-repairs/">網戸1枚からの小さな修理　→</a><a class="outline" data-ga-event="inner_window_open" href="./services/inner-window/">内窓の費用と結露対策 →</a><a class="outline" href="./services/house-cleaning/">ハウスクリーニング　→</a><a class="outline" href="./budget/">工事ごとの予算の目安を見る　→</a></p>
         </div></section>
 
-    <section class="check"><div class="wrap two"><div><p class="kicker light">外壁・屋根の塗り替えをお考えの方へ</p><h2>まずはご自宅で、<br><span class="rm-nb">費用と色を</span><span class="rm-nb">試してみませんか？</span></h2><p>氏名や電話番号の入力なし。塗装費用の目安と、外壁の色のイメージを無料で確認できます。</p><p class="other-work-help">内装・水まわり・小修繕の費用は、<a href="#contact">工事内容を送ってご相談ください →</a></p></div><div class="check-buttons"><a href="./painting_simulator.html"><small>30秒で概算チェック</small><b>外壁・屋根塗装の費用</b><i>→</i></a><a href="./color-simulator/"><small>写真で試せる</small><b>外壁カラーシミュレーター</b><i>→</i></a></div></div></section>
+    <section class="paint-tools" id="paint-tools" aria-labelledby="paint-tools-title">
+      <div class="wrap">
+        <div>
+          <p class="paint-label">外壁・屋根の塗り替え</p>
+          <h2 id="paint-tools-title">わが家に似合う色は？</h2>
+          <p>ご自宅の写真で外壁の色を試せます。写真がなくても、サンプルの家で色を見比べられます。</p>
+          <a class="paint-estimate" href="./painting_simulator.html">塗装費用を30秒で概算チェック →</a>
+          <p class="paint-other">内装・水まわり・小修繕の費用は、<a href="#contact">こちらからご相談ください</a>。</p>
+        </div>
+        <a class="paint-example" href="./color-simulator/" data-ga-location="home_paint_example">
+          <span class="paint-pair">
+            <span><img src="./assets/web/site/sim-beige.webp" width="624" height="456" loading="lazy" alt="ベージュの外壁のシミュレーション">ベージュ</span>
+            <span><img src="./assets/web/site/sim-blue.webp" width="624" height="456" loading="lazy" alt="同じ家の外壁をブルーグレーに変更した例">ブルーグレー</span>
+          </span>
+          <span class="paint-try">カラーシミュレーターで試す →</span>
+        </a>
+      </div>
+    </section>
 
     <section class="section works" id="works"><div class="wrap"><div class="section-head wide-head"><div><p class="kicker">施工事例</p><h2>実際の施工事例を、<br>費用・工期とともに。</h2></div><a class="outline" href="./works/">すべての施工事例を見る　→</a></div><div class="work-grid">
       <a href="./works/okegawa-kamogawa-bluegray/" class="work"><div class="work-photo work-ba"><figure><img src="./assets/optimized/page/assets/img/works/okegawa-kamogawa-before-north.webp" loading="lazy" decoding="async" alt="桶川市鴨川 F様邸 施工前の外壁"><figcaption>施工前</figcaption></figure><figure><img src="./assets/optimized/page/assets/img/works/okegawa-kamogawa-after-north.webp" loading="lazy" decoding="async" alt="桶川市鴨川 F様邸 施工後の外壁"><figcaption>施工後</figcaption></figure><span>外壁塗装</span></div><div><p>桶川市鴨川 F様邸</p><h3>色を変えて、<br>印象を一新する</h3><dl><div><dt>費用（税込）</dt><dd>120〜150<small>万円</small></dd></div><div><dt>工期</dt><dd>約1<small>ヶ月</small></dd></div></dl><small>築16年 ／ ブルーグレーと白の塗り分け</small></div></a>
