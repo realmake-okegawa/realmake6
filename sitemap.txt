@@ -180,3 +180,7 @@ https://realmake-okegawa.github.io/realmake6/works/okegawa-shoji-style-inner-win
 https://realmake-okegawa.github.io/realmake6/works/okegawa-washitsu-kyokabe-fusuma/
 https://realmake-okegawa.github.io/realmake6/works/saitama-iwatsuki-monier/
 https://realmake-okegawa.github.io/realmake6/works/saitama-kita-mortar/
+https://realmake-okegawa.github.io/realmake6/guide/inner-window/
+https://realmake-okegawa.github.io/realmake6/guide/kitamoto-shutter/
+https://realmake-okegawa.github.io/realmake6/guide/screen-repair/
+https://realmake-okegawa.github.io/realmake6/guide/wall-and-roof/
