@@ -60,9 +60,11 @@ const relatedTargets = {
   ihCase: ["works/okegawa-ih-cooking-heater/", "桶川市でIHクッキングヒーターを取り替えた施工事例"],
   kitchenService: ["services/kitchen-reform/", "桶川市周辺のキッチンリフォーム"],
   budgetWater: ["budget/#budget-water", "工事ごとの予算の目安（水まわり・設備）"],
+  condensationInner: ["blog/2026-11-19-okegawa-window-condensation-inner-window/", "窓の結露・窓ぎわの寒さは、内窓で減らせる？理由と今日からできる対策"],
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
+  [["2026-12-21-snowy-cold-inner-window-consultation"], ["innerService", "innerCost", "condensationInner"]],
   [["2026-07-12-chalking-check"], ["clearCase", "exteriorService", "paintCost"]],
   [["2026-07-13-caulking-deterioration", "2026-07-19-caulking-work-1"], ["sealingCase", "exteriorService", "worksExterior"]],
   [["2026-08-21-line-photo-elevation-estimate", "2026-08-27-estimate-consultation-poster"], ["photoEstimate", "paintPrice", "worksExterior"]],

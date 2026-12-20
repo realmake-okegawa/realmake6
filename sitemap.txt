@@ -137,6 +137,7 @@ https://realmake-okegawa.github.io/realmake6/blog/2026-12-13-washitsu-wall-topco
 https://realmake-okegawa.github.io/realmake6/blog/2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete/
 https://realmake-okegawa.github.io/realmake6/blog/2026-12-15-okegawa-ih-cooking-heater-replacement/
 https://realmake-okegawa.github.io/realmake6/blog/2026-12-20-ageo-window-grille-installation/
+https://realmake-okegawa.github.io/realmake6/blog/2026-12-21-snowy-cold-inner-window-consultation/
 https://realmake-okegawa.github.io/realmake6/blog/
 https://realmake-okegawa.github.io/realmake6/budget/
 https://realmake-okegawa.github.io/realmake6/check/
@@ -147,6 +148,10 @@ https://realmake-okegawa.github.io/realmake6/exterior-painting/
 https://realmake-okegawa.github.io/realmake6/faq/
 https://realmake-okegawa.github.io/realmake6/flow/
 https://realmake-okegawa.github.io/realmake6/gallery/
+https://realmake-okegawa.github.io/realmake6/guide/inner-window/
+https://realmake-okegawa.github.io/realmake6/guide/kitamoto-shutter/
+https://realmake-okegawa.github.io/realmake6/guide/screen-repair/
+https://realmake-okegawa.github.io/realmake6/guide/wall-and-roof/
 https://realmake-okegawa.github.io/realmake6/how-to-choose/
 https://realmake-okegawa.github.io/realmake6/
 https://realmake-okegawa.github.io/realmake6/painting_simulator.html
@@ -180,7 +185,3 @@ https://realmake-okegawa.github.io/realmake6/works/okegawa-shoji-style-inner-win
 https://realmake-okegawa.github.io/realmake6/works/okegawa-washitsu-kyokabe-fusuma/
 https://realmake-okegawa.github.io/realmake6/works/saitama-iwatsuki-monier/
 https://realmake-okegawa.github.io/realmake6/works/saitama-kita-mortar/
-https://realmake-okegawa.github.io/realmake6/guide/inner-window/
-https://realmake-okegawa.github.io/realmake6/guide/kitamoto-shutter/
-https://realmake-okegawa.github.io/realmake6/guide/screen-repair/
-https://realmake-okegawa.github.io/realmake6/guide/wall-and-roof/
