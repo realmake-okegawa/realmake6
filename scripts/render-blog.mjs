@@ -44,6 +44,7 @@ const relatedTargets = {
   innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、2026年の国の補助金"],
   shojiInner: ["works/okegawa-shoji-style-inner-window/", "桶川市で障子風の内窓を取り付けた施工事例"],
   grilleCase: ["works/okegawa-kawatagaya-window-grille/", "桶川市川田谷の面格子の取付け写真と費用"],
+  ageoGrille: ["works/ageo-window-grille/", "上尾市T様邸の面格子の取付け（取付け前後の写真）"],
   shutterCase: ["works/kitamoto-shutter-box/", "北本市の防犯対策（2階の窓4か所にシャッターボックスを設置）"],
   screenCost: ["blog/2026-11-11-okegawa-screen-repair-price/", "網戸1枚の張り替え料金と頼み方"],
   ageo: ["area/ageo/", "上尾市での工事の費用目安と近隣の施工例"],
@@ -93,6 +94,7 @@ const relatedGroups = [
     "2026-12-13-washitsu-wall-topcoat-fusuma", "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete",
   ], ["washitsuCase", "interiorService", "budgetInterior"]],
   [["2026-12-15-okegawa-ih-cooking-heater-replacement"], ["ihCase", "kitchenService", "budgetWater"]],
+  [["2026-12-20-ageo-window-grille-installation"], ["ageoGrille", "grilleCase", "windowService"]],
 ];
 // 個別に決めていない記事は、内容から工事ページへの案内を自動で付ける（読んだ人を工事の説明・費用・事例へ）。
 // タイトルを優先して判定する。日々のこと・地域活動の記事はタイトルだけで判定し、当てはまらなければ工事の一覧だけを付ける。

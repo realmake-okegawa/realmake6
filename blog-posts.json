@@ -1,5 +1,45 @@
 [
   {
+    "date": "2026-12-20",
+    "category": "現場ブログ",
+    "title": "上尾市T様邸で面格子の取付け工事を行いました。現地確認から約2週間で完了",
+    "body": [
+      "おはようございます。",
+      "昨日は上尾市Ｔ様邸の面格子の取付け工事をさせて頂きました💪🏼\nお客様が防犯への不安を抱えていましたので、面格子を設置して防犯対策を行いました✨",
+      "スリムダクト(エアコンのカバー)の絡む部分は一度スリムダクトを外して設置しました☝🏼",
+      "現地確認と打ち合わせから見積り、施工まで通して約2週間で対応することができました！\nかなり早い対応ができたと思っておりますし、お客様も早くて助かりましたと言ってくださいました😊",
+      "取付け前と取付け後の写真は、写真の下の「関連するページ」にある施工事例でもご覧いただけます👇🏼"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-12-20-ageo-window-grille-installation-2.jpg",
+        "alt": "エアコンの配管カバーのすぐ横の窓に取り付けた、白い縦格子の面格子",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-12-20-ageo-window-grille-installation-2.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-20-ageo-window-grille-installation-2.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-20-ageo-window-grille-installation-1.jpg",
+        "alt": "面格子を取り付ける前の窓。窓の右側を通るエアコンの配管カバーを一部外したところ",
+        "src": "assets/optimized/blog/full/blog/2026-12-20-ageo-window-grille-installation-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-20-ageo-window-grille-installation-1.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-20-ageo-window-grille-installation-3.jpg",
+        "alt": "上尾市T様邸の窓に取り付けた白い面格子を左側から見た様子",
+        "src": "assets/optimized/blog/full/blog/2026-12-20-ageo-window-grille-installation-3.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-20-ageo-window-grille-installation-3.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-20-ageo-window-grille-installation-4.jpg",
+        "alt": "上尾市T様邸の窓に取り付けた白い面格子を右側から見た様子",
+        "src": "assets/optimized/blog/full/blog/2026-12-20-ageo-window-grille-installation-4.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-20-ageo-window-grille-installation-4.webp"
+      }
+    ],
+    "slug": "2026-12-20-ageo-window-grille-installation"
+  },
+  {
     "date": "2026-12-15",
     "category": "現場ブログ",
     "title": "桶川市でIHクッキングヒーターを取り替えました。キッチンはそのままで、IHだけ新しく",
