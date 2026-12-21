@@ -186,6 +186,7 @@ body {
   margin-bottom: 16px; color: var(--white);
 }
 .total-banner h2 { font-size: 13px; opacity: .8; margin-bottom: 8px; font-weight: 600; }
+.simulator-page .total-banner h2 { color: rgba(255,255,255,.9) !important; }
 .total-mid { font-size: clamp(28px,9vw,44px); font-weight: 900; color: var(--accent); line-height: 1; }
 .total-mid span { font-size: 15px; font-weight: 600; color: rgba(255,255,255,.75); }
 .total-range { margin-top: 8px; font-size: 13px; font-weight: 600; color: rgba(255,255,255,.6); }
@@ -313,15 +314,20 @@ body {
      ★ 単価設定（ここを変更してください）
 ============================================================ -->
 <script>
+// 外壁・屋根の単価は、下地補修・養生・3回塗り込み。
+// 30坪・外壁＋屋根・コーキング打ち替え・付帯部なしの税込合計が、price/ の塗料ごとの目安
+// （シリコン110〜150万円、フッ素130〜180万円、無機150〜200万円。代表指定 2026-12-22）に合うように決めている。
 const PRICES = {
   wall: {
-    radical: { min:2500, max:3500, mid:3000, label:'ラジカル制御型シリコン', life:'12〜15年' },
-    fluoro:  { min:3500, max:4800, mid:4160, label:'フッ素',               life:'15〜20年' },
-    mukki:   { min:4500, max:5500, mid:5000, label:'無機',                 life:'20〜25年' },
+    radical: { min:4580, max:5960, mid:5340, label:'ラジカル制御型シリコン', life:'12〜15年' },
+    fluoro:  { min:5720, max:7640, mid:6740, label:'フッ素',               life:'15〜20年' },
+    mukki:   { min:6850, max:8770, mid:7880, label:'無機',                 life:'20〜25年' },
   },
   roof: {
-    silicon: { min:2500, max:3500, mid:3000, label:'シリコン／ラジカル制御型', life:'10〜15年' },
-    heat:    { min:2700, max:3700, mid:3200, label:'遮熱シリコン',             life:'10〜15年' },
+    silicon: { min:2900, max:3700, mid:3300, label:'シリコン／ラジカル制御型', life:'10〜15年' },
+    heat:    { min:3100, max:3900, mid:3500, label:'遮熱シリコン',             life:'10〜15年' },
+    fluoro:  { min:3600, max:4800, mid:4200, label:'フッ素',                   life:'15〜20年' },
+    mukki:   { min:4300, max:5500, mid:4900, label:'無機',                     life:'20〜25年' },
   },
   scaffold: { min:700, max:1000, mid:850  }, // 円/m²（架面積・坪数テーブル使用）
   washing:  { min:200, max:300,  mid:250  }, // 円/m²（外壁面積）
@@ -486,7 +492,7 @@ const PHONE_URL = 'tel:09014340189';
     </div>
     <details class="estimate-options" id="work-options">
       <summary>屋根の塗料・付帯工事を詳しく設定する（任意）</summary>
-      <p class="estimate-help">屋根塗料の初期設定はシリコン／ラジカル制御型です。軒天・雨樋・破風・ベランダ防水は、ここで選んだ場合のみ概算に加算されます。</p>
+      <p class="estimate-help">屋根の塗料は、はじめは外壁と同じ種類になっています。変えたいときは選び直してください。軒天・雨樋・破風・ベランダ防水は、ここで選んだ場合のみ概算に加算されます。</p>
     <div class="fg">
       <div class="expand open" id="roofExp">
         <label class="fl">屋根塗料の種類</label>
@@ -495,6 +501,10 @@ const PHONE_URL = 'tel:09014340189';
           <label for="rg_si">シリコン／<br>ラジカル制御型<br><small style="opacity:.7;font-weight:400">耐用10〜15年</small></label>
           <input type="radio" name="roofG" id="rg_ht" value="heat">
           <label for="rg_ht">遮熱シリコン<br><small style="opacity:.7;font-weight:400">耐用10〜15年</small></label>
+          <input type="radio" name="roofG" id="rg_fl" value="fluoro">
+          <label for="rg_fl">フッ素<br><small style="opacity:.7;font-weight:400">耐用15〜20年</small></label>
+          <input type="radio" name="roofG" id="rg_mk" value="mukki">
+          <label for="rg_mk">無機<br><small style="opacity:.7;font-weight:400">耐用20〜25年</small></label>
         </div>
       </div>
     </div>
@@ -681,6 +691,14 @@ document.querySelectorAll('[data-phone-link]').forEach((link) => { link.href = P
 ============================================================ */
 let currentStep = 1;
 
+// 屋根の塗料は、お客様が自分で選ぶまでは外壁と同じ種類に合わせる
+const ROOF_FOR_WALL = { radical:'silicon', fluoro:'fluoro', mukki:'mukki' };
+let roofGradeChosen = false;
+document.querySelectorAll('input[name="roofG"]').forEach(el => el.addEventListener('change', () => { roofGradeChosen = true; }));
+document.querySelectorAll('input[name="wg"]').forEach(el => el.addEventListener('change', () => {
+  if (!roofGradeChosen) document.querySelector(`input[name="roofG"][value="${ROOF_FOR_WALL[el.value]}"]`).checked = true;
+}));
+
 /* ============================================================
    ステップ管理
 ============================================================ */
@@ -740,7 +758,7 @@ function calcAndShow() {
   const rows = [];
 
   // 外壁塗装
-  rows.push({ label:`外壁塗装（${PRICES.wall[wG].label}）`, qty:`${t.wall}㎡`, c: cv(PRICES.wall[wG], t.wall) });
+  rows.push({ label:`外壁塗装（${PRICES.wall[wG].label}／下地補修・養生込み）`, qty:`${t.wall}㎡`, c: cv(PRICES.wall[wG], t.wall) });
 
   // 足場（1回のみ）
   rows.push({ label:'足場設置・解体', qty:`架面積${t.scaffold}㎡`, c: cv(PRICES.scaffold, t.scaffold) });
@@ -755,7 +773,7 @@ function calcAndShow() {
 
   // 屋根塗装
   if (doRf) {
-    rows.push({ label:`屋根塗装（${PRICES.roof[rfG].label}）`, qty:`${t.roof}㎡`, c: cv(PRICES.roof[rfG], t.roof) });
+    rows.push({ label:`屋根塗装（${PRICES.roof[rfG].label}／下地補修・養生込み）`, qty:`${t.roof}㎡`, c: cv(PRICES.roof[rfG], t.roof) });
   }
 
   // 軒天
@@ -842,6 +860,7 @@ function resetSim() {
   document.getElementById('rf_y').checked = true;
   document.getElementById('roofExp').classList.add('open');
   document.querySelector('input[name="roofG"][value="silicon"]').checked = true;
+  roofGradeChosen = false;
   document.getElementById('vr_n').checked = true;
   document.getElementById('verExp').classList.remove('open');
   document.getElementById('verArea').value = '10';
