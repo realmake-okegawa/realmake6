@@ -64,6 +64,7 @@ const relatedTargets = {
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
+  [["2026-12-22-astec-paint-direct-purchase"], ["exteriorService", "roofService", "paintPrice"]],
   [["2026-12-21-snowy-cold-inner-window-consultation"], ["innerService", "innerCost", "condensationInner"]],
   [["2026-07-12-chalking-check"], ["clearCase", "exteriorService", "paintCost"]],
   [["2026-07-13-caulking-deterioration", "2026-07-19-caulking-work-1"], ["sealingCase", "exteriorService", "worksExterior"]],

@@ -1,5 +1,28 @@
 [
   {
+    "date": "2026-12-22",
+    "category": "お知らせ",
+    "title": "アステックペイントの塗料を、メーカーから直接仕入れできるようになりました",
+    "body": [
+      "【お知らせ】\n塗料をメーカーから直接仕入れできるようになりました☝🏼",
+      "この度、塗料メーカーの「アステックペイント」さんから、塗料を直接仕入れできるようになりました🔥",
+      "間に入る費用がかからない分、アステックペイントさんの塗料を使う工事は、今年5月の値上がり前の価格でご案内できます✨",
+      "塗料の質や塗る回数はそのまま。変わるのは仕入れ方だけです👍🏼",
+      "おすすめは、太陽の熱を反射して夏の暑さをやわらげる「遮熱塗料」です☝🏼",
+      "「うちの外壁、そろそろかな？」くらいのご相談でも大丈夫です😊\nお気軽にご相談ください✨"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-12-22-astec-paint-direct-purchase-1.jpg",
+        "alt": "アステックペイントの塗装会社向け総合カタログの表紙",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-12-22-astec-paint-direct-purchase-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-22-astec-paint-direct-purchase-1.webp"
+      }
+    ],
+    "slug": "2026-12-22-astec-paint-direct-purchase"
+  },
+  {
     "date": "2026-12-21",
     "category": "お知らせ",
     "title": "雪の日は窓ぎわが冷えます。1月・2月の寒さに向けて、内窓のご相談はお早めに",
