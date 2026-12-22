@@ -13,7 +13,7 @@
     photo: { href: './photo-estimate/', title: '写真＋立面図から概算見積り', text: 'もっと具体的な金額を知りたい方は、写真＋立面図からの概算見積りもご利用いただけます。' },
     price: { href: './price/', title: '料金の目安', text: '外壁・屋根塗装の費用の考え方と目安をまとめています。' },
     exterior: { href: './exterior-painting/', title: '外壁塗装・外壁補修', text: '塗り替えが必要な症状と、塗る前に直すところをご説明しています。' },
-    roof: { href: './services/roof-painting/', title: '屋根塗装・屋根修理', text: '屋根材によっては塗装が要らないこともあります。' },
+    roof: { href: './roof-painting/', title: '屋根塗装・屋根修理', text: '屋根材によっては塗装が要らないこともあります。' },
     worksExterior: { href: './works/?type=exterior#works-list', title: '外壁・屋根の施工事例', text: '桶川市などで行った工事を、費用・工期まで公開しています。' },
     reviews: { href: './reviews/', title: 'お客様の声・Googleクチコミ', text: '工事をご依頼いただいた方の声をそのまま掲載しています。' },
     company: { href: './company/', title: '代表・会社について', text: '桶川市生まれ・桶川市在住の代表 大川がお話をうかがいます。' },

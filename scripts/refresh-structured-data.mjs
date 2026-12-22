@@ -13,7 +13,7 @@ const staticPages = [
   "works/okegawa-kawatagaya-clear/index.html",
   "works/okegawa-kamogawa-bluegray/index.html",
   "exterior-painting/index.html",
-  "services/roof-painting/index.html",
+  "roof-painting/index.html",
   "price/index.html",
   "company/index.html",
   "reviews/index.html",
@@ -106,7 +106,7 @@ const servicePages = new Map([
     name: "外壁塗装",
     description: "外壁の色あせ、ひび割れ、チョーキング、コーキングの劣化を確認し、高圧洗浄・下地補修・3回塗りで行う外壁塗装サービスです。",
   }],
-  ["services/roof-painting/index.html", {
+  ["roof-painting/index.html", {
     name: "屋根塗装",
     description: "屋根材と劣化状態を確認し、必要な下地処理と塗装を行う屋根塗装サービスです。",
   }],

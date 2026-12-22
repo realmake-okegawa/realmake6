@@ -33,7 +33,7 @@ const relatedTargets = {
   exteriorService: ["exterior-painting/", "桶川市の外壁塗装・外壁補修（症状・施工方法・料金目安）"],
   worksExterior: ["works/?type=exterior#works-list", "外壁・屋根塗装の施工事例（費用・工期つき）"],
   paintPrice: ["price/", "外壁塗装・屋根塗装の料金目安と、費用を知る3つの方法"],
-  roofService: ["services/roof-painting/", "桶川市の屋根塗装・屋根修理（劣化症状・施工方法・料金目安）"],
+  roofService: ["roof-painting/", "桶川市の屋根塗装・屋根修理（劣化症状・施工方法・料金目安）"],
   paintCost: ["blog/2026-11-12-okegawa-exterior-painting-cost/", "桶川市で外壁塗装をするといくら？費用の目安と金額が変わる理由"],
   interiorService: ["services/interior-reform/", "桶川市周辺の内装リフォーム"],
   iwatsukiRoof: ["works/saitama-iwatsuki-monier/", "モニエル瓦の屋根塗装の施工事例（さいたま市岩槻区）"],
@@ -217,7 +217,7 @@ function header(relativePath) {
 }
 
 function footer(relativePath) {
-  return `  <footer class="sitefoot"><div class="wrap"><a href="${relativePath}index.html">ホーム</a><a href="${relativePath}exterior-painting/">外壁塗装</a><a href="${relativePath}services/roof-painting/index.html">屋根塗装</a><a href="${relativePath}services/interior-reform/index.html">内装リフォーム</a><a href="${relativePath}services/window-reform/index.html">窓まわりの工事</a><a href="${relativePath}services/kitchen-reform/index.html">キッチンリフォーム</a><a href="${relativePath}services/toilet-reform/index.html">トイレリフォーム</a><a href="${relativePath}services/house-cleaning/index.html">ハウスクリーニング</a><a href="${relativePath}small-repairs/index.html">小さな修理</a><a href="${relativePath}services/index.html">工事の一覧</a><a href="${relativePath}works/index.html">施工事例</a><a href="${relativePath}company/index.html">代表・会社情報</a><a href="${relativePath}faq/index.html">FAQ</a><a href="${relativePath}area/okegawa/index.html">桶川市</a><div class="cp">Real Make（リアルメイク）／埼玉県桶川市上日出谷南2-1-19／090-1434-0189</div></div></footer>`;
+  return `  <footer class="sitefoot"><div class="wrap"><a href="${relativePath}index.html">ホーム</a><a href="${relativePath}exterior-painting/">外壁塗装</a><a href="${relativePath}roof-painting/">屋根塗装</a><a href="${relativePath}services/interior-reform/index.html">内装リフォーム</a><a href="${relativePath}services/window-reform/index.html">窓まわりの工事</a><a href="${relativePath}services/kitchen-reform/index.html">キッチンリフォーム</a><a href="${relativePath}services/toilet-reform/index.html">トイレリフォーム</a><a href="${relativePath}services/house-cleaning/index.html">ハウスクリーニング</a><a href="${relativePath}small-repairs/index.html">小さな修理</a><a href="${relativePath}services/index.html">工事の一覧</a><a href="${relativePath}works/index.html">施工事例</a><a href="${relativePath}company/index.html">代表・会社情報</a><a href="${relativePath}faq/index.html">FAQ</a><a href="${relativePath}area/okegawa/index.html">桶川市</a><div class="cp">Real Make（リアルメイク）／埼玉県桶川市上日出谷南2-1-19／090-1434-0189</div></div></footer>`;
 }
 
 function head({ title, description, canonical, relativePath, data, ogImage = defaultOgImage, type = "website" }) {

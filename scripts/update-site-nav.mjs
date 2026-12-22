@@ -17,7 +17,7 @@ const pages = [
   { file: "reason/index.html", root: "../", current: "reason" },
   { file: "reviews/index.html", root: "../", current: "reason" },
   { file: "exterior-painting/index.html", root: "../../", current: "exterior" },
-  { file: "services/roof-painting/index.html", root: "../../", current: "roof" },
+  { file: "roof-painting/index.html", root: "../", current: "roof" },
   { file: "support/index.html", root: "../", current: "reason" },
   { file: "works/index.html", root: "../", current: "works" },
   { file: "works/okegawa-kamogawa-bluegray/index.html", root: "../../", current: "works" },

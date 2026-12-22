@@ -14,7 +14,7 @@
 | 内容 | 現在の表記 | 記載ファイル・行 | 備考 |
 | --- | --- | --- | --- |
 | 外壁塗装 | 880,000〜1,320,000円（税込） | `price/index.html:61` / `services/exterior-painting/index.html:133` / `faq/index.html:54` | 足場代を含む |
-| 屋根塗装 | 385,000〜660,000円（税込） | `price/index.html:62` / `services/roof-painting/index.html:127` / `faq/index.html:55` | 足場代を含む |
+| 屋根塗装 | 385,000〜660,000円（税込） | `price/index.html:62` / `roof-painting/index.html:159` / `faq/index.html:55` | 足場代を含む |
 | 外壁＋屋根（シリコン） | 1,100,000〜1,500,000円（税込・代表指定 2026-12-22） | `price/index.html` / `budget/index.html` / `area/ageo/index.html` / `blog-posts.json`（外壁塗装・屋根塗装の費用の記事） | 約30坪・足場代を含む |
 | 外壁＋屋根（フッ素） | 1,300,000〜1,800,000円（税込・代表指定 2026-12-22） | `price/index.html` / `budget/index.html` / `area/ageo/index.html` / `blog-posts.json`（外壁塗装・屋根塗装の費用の記事） | 約30坪・足場代を含む |
 | 外壁＋屋根（無機） | 1,500,000〜2,000,000円（税込・代表指定 2026-12-22） | `price/index.html` / `budget/index.html` / `area/ageo/index.html` / `blog-posts.json`（外壁塗装・屋根塗装の費用の記事） | 約30坪・足場代を含む |
