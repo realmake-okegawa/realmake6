@@ -244,6 +244,8 @@ function homeCard(post) {
 }
 
 function articleContact(slug) {
+  if (slug === "2026-09-11-okegawa-inner-window-window-grille-installation") return {"url": "services/window-reform/#estimate", "label": "内窓と面格子の費用を見る", "desc": "寒さが気になる部屋と、防犯が気になる窓。どちらもまとめてご相談いただけます。まずは『寝室に内窓、浴室に面格子を考えています』のようにお聞かせください。"};
+  if (slug === "2026-10-30-okegawa-shutters-inner-windows-kitamoto-screens") return {"url": "services/window-reform/#estimate", "label": "網戸と内窓の費用を見る", "desc": "網戸の破れや窓ぎわの寒さが気になるときは、気になる箇所をお知らせください。枚数がまだ分からなくてもご相談いただけます。"};
   if ([
     "2026-12-21-snowy-cold-inner-window-consultation",
     "2026-12-08-rainy-days-indoor-drying-condensation-mold",
