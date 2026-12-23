@@ -319,7 +319,7 @@ ${indent(renderBody(post.body), 8)}
 ${gallery}
 ${relatedNav}      <nav class="blog-adjacent" aria-label="前後の記事">${olderLink}${newerLink}</nav>
     </div></article>
-    <section class="finalcta blog-article-cta"><div class="narrow"><h2>住まいのことで気になることがあれば、ご相談ください。</h2><p>${escapeHtml(cta.desc)}</p><div class="ctabtns"><a class="btn" href="${relativePath}${contactUrl}">フォームで相談する</a><a class="btn line" href="${lineUrl}" target="_blank" rel="noopener">LINEで無料相談</a><a class="btn ghost" href="${phoneUrl}">電話で相談</a><a class="btn ghost" href="${relativePath}${escapeHtml(cta.url)}">${escapeHtml(cta.label)}</a></div></div></section>
+    <section class="finalcta blog-article-cta"><div class="narrow"><h2>住まいのことで気になることがあれば、ご相談ください。</h2><p>${escapeHtml(cta.desc)}</p><div class="ctabtns"><a class="btn" href="${relativePath}${contactUrl}#contact-form-title">フォームで相談する</a><a class="btn line" href="${lineUrl}" target="_blank" rel="noopener">LINEで無料相談</a><a class="btn ghost" href="${phoneUrl}">電話で相談</a><a class="btn ghost" href="${relativePath}${escapeHtml(cta.url)}">${escapeHtml(cta.label)}</a></div></div></section>
   </main>
 ${footer(relativePath)}
 </body>
