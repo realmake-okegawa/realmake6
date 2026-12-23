@@ -231,5 +231,17 @@
   <nav class="fixed" data-ga-location="fixed_bar"><a href="tel:09014340189"><small>毎日 8:00〜18:00</small><b>電話で相談</b></a><a href="https://lin.ee/sEbKJ6O" target="_blank" rel="noopener"><small>写真がなくてもOK</small><b>LINEで相談</b></a></nav>
   <script>const b=document.querySelector('.menu'),n=document.querySelector('.mobile-nav');b.onclick=()=>{const o=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!o);n.classList.toggle('open',!o)};n.querySelectorAll('a').forEach(a=>a.onclick=()=>{b.setAttribute('aria-expanded',false);n.classList.remove('open')});</script>
   <script src="./assets/js/home-guide.js?v=20261223-holiday" defer></script>
+<script>
+(function () {
+  var start = Date.parse('2026-12-30T00:00:00+09:00');
+  var end = Date.parse('2027-01-05T00:00:00+09:00');
+  var now = Date.now();
+  if (now < start || now >= end) return;
+  var bar = document.querySelector('nav.fixed a[href^="tel:"] small');
+  var detail = document.querySelector('#contact a[href^="tel:"] em');
+  if (bar) bar.textContent = '1/5から受付';
+  if (detail) detail.textContent = '電話は1月5日から。休業中はLINEでご相談ください。';
+})();
+</script>
 </body>
 </html>
