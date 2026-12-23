@@ -244,6 +244,12 @@ function homeCard(post) {
 }
 
 function articleContact(slug) {
+  if (slug === "2026-12-15-okegawa-ih-cooking-heater-replacement") return {"url": "services/kitchen-reform/#ih", "label": "IH交換の工事費と含まれる作業を見る", "desc": "「今のキッチンのまま、IHだけ交換できますか？」とお聞かせください。型番は分かる範囲で大丈夫です。"};
+  if (slug === "2026-12-03-year-end-house-cleaning") return {"url": "services/house-cleaning/#price", "label": "場所別のクリーニング料金を見る", "desc": "「浴室と換気扇をお願いしたい」など、気になる場所とご希望の時期をお知らせください。"};
+  if (slug === "2026-12-01-okegawa-window-security") return {"url": "services/window-reform/#contents", "label": "面格子など窓まわりの工事を見る", "desc": "「道路に面した窓の防犯が気になる」など、窓の場所と気になることからご相談ください。"};
+  if (slug === "2026-10-09-kitamoto-window-shutter-box") return {"url": "works/kitamoto-shutter-box/", "label": "北本市の取付費用と工期を見る", "desc": "入居前の取付けをご希望の方は、お引っ越しの時期と、何階の窓かをお聞かせください。"};
+  if (slug === "2026-09-21-toilet-holder-iron-bar") return {"url": "small-repairs/#sr-inside", "label": "ホルダーや棚の取付けについて見る", "desc": "「購入したペーパーホルダーを取り付けたい」など、品物と取付けたい場所をお知らせください。"};
+  if (slug === "2026-09-16-shoji-repapering") return {"url": "services/window-reform/#questions", "label": "障子1枚からの相談について見る", "desc": "「和室の障子が1枚だけ破れました」というご相談も承ります。まずは枚数と気になる箇所をお知らせください。"};
   if (slug === "2026-09-11-okegawa-inner-window-window-grille-installation") return {"url": "services/window-reform/#estimate", "label": "内窓と面格子の費用を見る", "desc": "寒さが気になる部屋と、防犯が気になる窓。どちらもまとめてご相談いただけます。まずは『寝室に内窓、浴室に面格子を考えています』のようにお聞かせください。"};
   if (slug === "2026-10-30-okegawa-shutters-inner-windows-kitamoto-screens") return {"url": "services/window-reform/#estimate", "label": "網戸と内窓の費用を見る", "desc": "網戸の破れや窓ぎわの寒さが気になるときは、気になる箇所をお知らせください。枚数がまだ分からなくてもご相談いただけます。"};
   if ([
