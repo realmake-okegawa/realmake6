@@ -134,6 +134,12 @@
   }
 
   function contactHtml(p) {
+    var now = Date.now();
+    if (now >= Date.parse('2026-12-30T00:00:00+09:00') && now < Date.parse('2027-01-05T00:00:00+09:00')) {
+      var holidayLine = link(LINE, '<small>写真がなくてもOK</small><b>LINEで相談する</b>', 'guide-contact-btn guide-contact-line');
+      var example = p.showExample && p.example ? '<p class="guide-example">' + p.example + '</p>' : '';
+      return '<div class="guide-contact"><p>年末年始のお休み中もLINEでご相談いただけます。電話受付は1月5日からです。</p>' + example + '<div class="guide-contact-buttons">' + holidayLine + '</div></div>';
+    }
     var phone = link(TEL, '<small>お電話で相談（受付 8:00〜18:00）</small><b>090-1434-0189</b>', 'guide-contact-btn guide-contact-tel');
     var line = link(LINE, '<small>写真がなくてもOK</small><b>LINEで相談する</b>', 'guide-contact-btn guide-contact-line');
     if (p.contact === 'quiet') {
