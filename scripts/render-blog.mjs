@@ -243,8 +243,40 @@ function homeCard(post) {
 </a>`;
 }
 
+function articleContact(slug) {
+  if ([
+    "2026-12-21-snowy-cold-inner-window-consultation",
+    "2026-12-08-rainy-days-indoor-drying-condensation-mold",
+    "2026-11-19-okegawa-window-condensation-inner-window",
+    "2026-11-19-higashimatsuyama-high-window-inner-window",
+    "2026-11-13-okegawa-inner-window-cost",
+    "2026-09-04-kumagaya-inner-window-opening",
+    "2026-09-01-inner-window-installation-ten-windows",
+    "2026-08-30-shoji-style-inner-window-installation"
+  ].includes(slug)) return {"url":"services/inner-window/#cases","label":"内窓の費用と施工写真を見る","desc":"窓ぎわの寒さや結露が気になるお部屋を教えてください。窓の寸法が分からなくてもご相談いただけます。"};
+  if ([
+    "2026-12-23-year-end-screen-repair",
+    "2026-11-11-okegawa-screen-repair-price",
+    "2026-11-10-screen-repair",
+    "2026-10-21-screen-replacement-27",
+    "2026-09-19-screen-replacement",
+    "2026-06-10-screen-repair-1"
+  ].includes(slug)) return {"url":"services/window-reform/#estimate","label":"網戸の張り替え料金を見る","desc":"網戸1枚からご相談いただけます。枚数と、網の破れや開け閉めの具合をお聞かせください。"};
+  if ([
+    "2026-12-20-ageo-window-grille-installation",
+    "2026-08-28-window-grille-research"
+  ].includes(slug)) return {"url":"services/window-reform/#estimate","label":"面格子の取り付け費用を見る","desc":"窓の横に配管や雨どいがある場合も、まずは窓まわりの様子をお聞かせください。写真はなくても大丈夫です。"};
+  if ([
+    "2026-12-10-okegawa-washitsu-kyokabe-painting-start",
+    "2026-11-29-year-end-washitsu-wall-fusuma",
+    "2026-12-13-washitsu-wall-topcoat-fusuma",
+    "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete"
+  ].includes(slug)) return {"url":"budget/#budget-interior","label":"京壁・ふすまの料金を見る","desc":"和室の壁やふすまのことで気になる箇所をお聞かせください。写真がなくてもご相談いただけます。"};
+  return {url:"painting_simulator.html", label:"無料見積りを確認", desc:"写真を送ってのご相談、電話でのご相談、概算費用の確認に対応しています。"};
+}
+
 function articlePage(post, older, newer) {
-  const washitsu = ["2026-12-13-washitsu-wall-topcoat-fusuma", "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete"].includes(post.slug);
+  const cta = articleContact(post.slug);
   const relativePath = "../../";
   const canonical = `${siteUrl}/blog/${post.slug}/`;
   const postImages = images(post);
@@ -285,7 +317,7 @@ ${indent(renderBody(post.body), 8)}
 ${gallery}
 ${relatedNav}      <nav class="blog-adjacent" aria-label="前後の記事">${olderLink}${newerLink}</nav>
     </div></article>
-    <section class="finalcta blog-article-cta"><div class="narrow"><h2>住まいのことで気になることがあれば、ご相談ください。</h2><p>${washitsu ? "和室の壁やふすまのことで気になる箇所をお聞かせください。写真がなくてもご相談いただけます。" : "写真を送ってのご相談、電話でのご相談、概算費用の確認に対応しています。"}</p><div class="ctabtns"><a class="btn" href="${relativePath}${contactUrl}">フォームで相談する</a><a class="btn line" href="${lineUrl}" target="_blank" rel="noopener">LINEで無料相談</a><a class="btn ghost" href="${phoneUrl}">電話で相談</a><a class="btn ghost" href="${relativePath}${washitsu ? "budget/#budget-interior" : "painting_simulator.html"}">${washitsu ? "京壁・ふすまの料金を見る" : "無料見積りを確認"}</a></div></div></section>
+    <section class="finalcta blog-article-cta"><div class="narrow"><h2>住まいのことで気になることがあれば、ご相談ください。</h2><p>${escapeHtml(cta.desc)}</p><div class="ctabtns"><a class="btn" href="${relativePath}${contactUrl}">フォームで相談する</a><a class="btn line" href="${lineUrl}" target="_blank" rel="noopener">LINEで無料相談</a><a class="btn ghost" href="${phoneUrl}">電話で相談</a><a class="btn ghost" href="${relativePath}${escapeHtml(cta.url)}">${escapeHtml(cta.label)}</a></div></div></section>
   </main>
 ${footer(relativePath)}
 </body>
