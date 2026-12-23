@@ -244,6 +244,7 @@ function homeCard(post) {
 }
 
 function articlePage(post, older, newer) {
+  const washitsu = ["2026-12-13-washitsu-wall-topcoat-fusuma", "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete"].includes(post.slug);
   const relativePath = "../../";
   const canonical = `${siteUrl}/blog/${post.slug}/`;
   const postImages = images(post);
@@ -284,7 +285,7 @@ ${indent(renderBody(post.body), 8)}
 ${gallery}
 ${relatedNav}      <nav class="blog-adjacent" aria-label="前後の記事">${olderLink}${newerLink}</nav>
     </div></article>
-    <section class="finalcta blog-article-cta"><div class="narrow"><h2>住まいのことで気になることがあれば、ご相談ください。</h2><p>写真を送ってのご相談、電話でのご相談、概算費用の確認に対応しています。</p><div class="ctabtns"><a class="btn" href="${relativePath}${contactUrl}">フォームで相談する</a><a class="btn line" href="${lineUrl}" target="_blank" rel="noopener">LINEで無料相談</a><a class="btn ghost" href="${phoneUrl}">電話で相談</a><a class="btn ghost" href="${relativePath}painting_simulator.html">無料見積りを確認</a></div></div></section>
+    <section class="finalcta blog-article-cta"><div class="narrow"><h2>住まいのことで気になることがあれば、ご相談ください。</h2><p>${washitsu ? "和室の壁やふすまのことで気になる箇所をお聞かせください。写真がなくてもご相談いただけます。" : "写真を送ってのご相談、電話でのご相談、概算費用の確認に対応しています。"}</p><div class="ctabtns"><a class="btn" href="${relativePath}${contactUrl}">フォームで相談する</a><a class="btn line" href="${lineUrl}" target="_blank" rel="noopener">LINEで無料相談</a><a class="btn ghost" href="${phoneUrl}">電話で相談</a><a class="btn ghost" href="${relativePath}${washitsu ? "budget/#budget-interior" : "painting_simulator.html"}">${washitsu ? "京壁・ふすまの料金を見る" : "無料見積りを確認"}</a></div></div></section>
   </main>
 ${footer(relativePath)}
 </body>
