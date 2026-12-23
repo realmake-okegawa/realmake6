@@ -280,7 +280,96 @@ function articleContact(slug) {
     "2026-12-13-washitsu-wall-topcoat-fusuma",
     "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete"
   ].includes(slug)) return {"url":"budget/#budget-interior","label":"京壁・ふすまの料金を見る","desc":"和室の壁やふすまのことで気になる箇所をお聞かせください。写真がなくてもご相談いただけます。"};
-  return {url:"painting_simulator.html", label:"無料見積りを確認", desc:"写真を送ってのご相談、電話でのご相談、概算費用の確認に対応しています。"};
+  const generalDesc = "写真を送ってのご相談、電話でのご相談、概算費用の確認に対応しています。";
+  if ([
+    "2026-12-22-astec-paint-direct-purchase",
+    "2026-11-26-year-end-painting-still-in-time",
+    "2026-11-13-okegawa-roof-painting-cost",
+    "2026-11-12-okegawa-exterior-painting-cost",
+    "2026-10-26-shop-scaffold-removal-final-check",
+    "2026-10-24-okegawa-ageo-site-work",
+    "2026-10-19-final-site-inspection-bridge",
+    "2026-09-14-clear-sky",
+    "2026-09-10-rainy-day-window-grille-installation",
+    "2026-09-08-okegawa-factory-glass-replacement",
+    "2026-08-26-thermoeye-si-roof-painting",
+    "2026-08-25-ecocute-wall-touchup",
+    "2026-08-21-line-photo-elevation-estimate",
+    "2026-08-18-how-to-choose-an-exterior-painting-company",
+    "2026-08-05-obon-free-inspection",
+    "2026-08-03-l75-40b-textured-siding",
+    "2026-08-02-color-simulation-navy",
+    "2026-08-01-exterior-topcoat-1",
+    "2026-07-31-color-selection-support-1",
+    "2026-07-30-color-simulator-guide-1",
+    "2026-07-29-exterior-sealer-primer-1",
+    "2026-07-28-masking-complete-1",
+    "2026-07-27-sudden-storm-1",
+    "2026-07-26-sales-warning-1",
+    "2026-07-25-roof-topcoat-1",
+    "2026-07-24-roof-rustproofing-1",
+    "2026-07-23-roof-primer-1",
+    "2026-07-22-caulking-complete-1",
+    "2026-07-20-ai-color-proposal-1",
+    "2026-07-19-caulking-work-1",
+    "2026-07-17-pressure-washing-1",
+    "2026-07-16-exterior-painting-four-steps",
+    "2026-07-15-okegawa-gion-festival",
+    "2026-07-14-wall-crack-check",
+    "2026-07-13-caulking-deterioration",
+    "2026-07-12-chalking-check",
+    "2026-07-06-estimate-simulator-ready-1",
+    "2026-07-05-completed-wall-refresh-1",
+    "2026-07-01-tobukuro-iron-1",
+    "2026-06-30-amado-paint-1",
+    "2026-06-29-notice-apology-1",
+    "2026-06-28-simulator-launch-1",
+    "2026-06-25-gutter-kiriyoke-1",
+    "2026-06-24-topcoat-finish-gutter-1",
+    "2026-06-23-topcoat-complete-1",
+    "2026-06-20-topcoat-work-1",
+    "2026-06-19-washing-midcoat-1",
+    "2026-06-18-midcoat-work-1",
+    "2026-06-15-undercoat-work-1",
+    "2026-06-14-masking-work-1",
+    "2026-06-13-before-after-1",
+    "2026-06-11-leak-repair-resume-1"
+  ].includes(slug)) return {url:"painting_simulator.html",label:"外壁・屋根塗装の概算を見る",desc:generalDesc};
+  if ([
+    "2026-11-14-rooftop-coping-middle-top-coat",
+    "2026-11-13-okegawa-balcony-waterproofing-cost",
+    "2026-11-12-rooftop-coping-dew-caulking",
+    "2026-11-11-rooftop-coping-rust-prevention",
+    "2026-10-23-okegawa-balcony-topcoat-shop-painting",
+    "2026-09-05-okegawa-balcony-waterproofing-prep"
+  ].includes(slug)) return {url:"budget/#budget-exterior",label:"外壁・屋根・ベランダの予算を見る",desc:generalDesc};
+  if ([
+    "2026-11-01-health-check-screen-disassembly",
+    "2026-10-03-higashimatsuyama-inner-window-kitamoto-wave-plate-film",
+    "2026-08-24-bay-window-security-consultation",
+    "2026-08-23-glass-cutting-practice",
+    "2026-08-07-inner-window-installation",
+    "2026-07-02-cactus-flower-cleanup-1"
+  ].includes(slug)) return {url:"services/window-reform/#contents",label:"窓まわりの工事を見る",desc:generalDesc};
+  if ([
+    "2026-11-23-new-house-nameplate-installation",
+    "2026-11-22-apartment-wood-frame-putty-painting",
+    "2026-11-06-okegawa-apartment-wood-frame-painting",
+    "2026-09-03-kawagoe-wood-painting-finish",
+    "2026-09-02-kawagoe-wood-painting",
+    "2026-08-17-entrance-design-painting-first-project",
+    "2026-08-16-entrance-design-painting",
+    "2026-08-12-typhoon-strong-wind-home-check",
+    "2026-08-09-balcony-handrail-eaves-01",
+    "2026-08-04-wooden-balcony-handrail-01",
+    "2026-07-08-room-cleanout-request-1",
+    "2026-06-27-typhoon-check-cactus-1",
+    "2026-06-26-typhoon-visit-sales-1",
+    "2026-06-08-post-replacement-1",
+    "2026-06-05-roof-sales-response-1",
+    "2026-06-04-roof-inspection-scam-1"
+  ].includes(slug)) return {url:"small-repairs/",label:"小さな修繕の相談例を見る",desc:generalDesc};
+  return {url:"budget/",label:"工事別の予算を見る",desc:generalDesc};
 }
 
 function articlePage(post, older, newer) {
