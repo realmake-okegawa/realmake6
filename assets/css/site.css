@@ -241,7 +241,7 @@ table.data tbody th{font-weight:700;color:var(--ink);white-space:nowrap}
 }
 
 /* 事例カード（一覧・要約用） */
-.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:28px;margin-top:30px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,300px),1fr));gap:28px;margin-top:30px}
 .card{background:#fff;border:1px solid var(--line);text-decoration:none;display:block;color:var(--body);
   transition:box-shadow .2s,transform .2s}
 .card:hover{box-shadow:0 8px 28px rgba(0,0,0,.08);transform:translateY(-2px)}
