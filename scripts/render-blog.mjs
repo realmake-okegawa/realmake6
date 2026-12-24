@@ -64,6 +64,7 @@ const relatedTargets = {
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
+  [["2026-12-24-new-year-painting-campaign"], ["exteriorService", "roofService", "worksExterior"]],
   [["2026-12-23-year-end-screen-repair"], ["screenCost", "screenPickup", "windowService"]],
   [["2026-12-22-astec-paint-direct-purchase"], ["exteriorService", "roofService", "paintPrice"]],
   [["2026-12-21-snowy-cold-inner-window-consultation"], ["innerService", "innerCost", "condensationInner"]],
@@ -136,6 +137,17 @@ const relatedLinks = (slug, post) => {
     keys = ["innerService", ...keys.filter(key => key !== "windowService")];
   }
   return [...new Set(keys)].filter((key) => !relatedTargets[key][0].includes(slug)).slice(0, 3).map((key) => relatedTargets[key]);
+};
+
+// 特定の記事だけ、本文のすぐ下に出す相談の案内。キャンペーンが終わったら、ここから slug を消してください。
+const consultBoxes = {
+  "2026-12-24-new-year-painting-campaign": (relativePath) => `      <section class="blog-consult" aria-labelledby="campaign-consult-title" data-ga-location="campaign_article" style="margin:34px 0 0;padding:24px 20px;background:#fff;border:1px solid var(--line);border-top:4px solid #a3302a">
+        <h2 id="campaign-consult-title" style="margin:0 0 12px;font-size:20px;line-height:1.5">迷ったら、この例文をお使いください</h2>
+        <p style="margin:0 0 14px">〇〇を書きかえてお送りください。わからないところや、当てはまらない行は消して大丈夫です。写真がなくても、工事をするか決めていなくてもご相談いただけます。</p>
+        <p style="margin:0 0 14px;padding:16px;background:#f7f5f1;line-height:1.9">新春キャンペーンの記事を見ました。<br>〇〇市の戸建てで、築〇年です。<br>外壁の色あせが気になっています。<br>屋根も一緒に塗るか迷っています。<br>費用の目安を教えてください。</p>
+        <p style="margin:0 0 18px;font-size:14px">期間内にご契約いただいた先着3組様が対象です。受付状況は、ご相談のときにご案内します。<br>お電話では「新春キャンペーンの記事を見ました」とお伝えください。</p>
+        <div class="ctabtns"><a class="btn line" href="https://lin.ee/sEbKJ6O" target="_blank" rel="noopener">LINEで相談する</a><a class="btn" href="${relativePath}contact/#contact-form-title">フォームで相談する</a><a class="btn ghost" href="tel:09014340189">電話で相談する</a></div>
+      </section>`,
 };
 
 const escapeHtml = (value = "") => String(value)
@@ -410,7 +422,7 @@ ${header(relativePath)}
       <h1>${escapeHtml(post.title)}</h1>
       <div class="blog-article-body">
 ${indent(renderBody(post.body), 8)}
-      </div>
+      </div>${consultBoxes[post.slug] ? `\n${consultBoxes[post.slug](relativePath)}` : ""}
 ${gallery}
 ${relatedNav}      <nav class="blog-adjacent" aria-label="前後の記事">${olderLink}${newerLink}</nav>
     </div></article>
