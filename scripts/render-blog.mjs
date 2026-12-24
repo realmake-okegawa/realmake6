@@ -41,7 +41,8 @@ const relatedTargets = {
   balconyCost: ["blog/2026-11-13-okegawa-balcony-waterproofing-cost/", "桶川市でベランダ防水を頼むといくら？費用の目安と点検したいサイン"],
   balconyPrep: ["blog/2026-09-05-okegawa-balcony-waterproofing-prep/", "床が浮いていたベランダの、シートの撤去と下地処理の記録"],
   innerService: ["inner-window/", "内窓の費用と施工写真・補助金の確認方法"],
-  innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、2026年の国の補助金"],
+  subsidyOkegawa: ["subsidy/okegawa/", "桶川市の住宅リフォーム補助金の条件と申請の順番"],
+  innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、使える補助金"],
   shojiInner: ["works/okegawa-shoji-style-inner-window/", "桶川市で障子風の内窓を取り付けた施工事例"],
   grilleCase: ["works/okegawa-kawatagaya-window-grille/", "桶川市川田谷の面格子の取付け写真と費用"],
   ageoGrille: ["works/ageo-window-grille/", "上尾市T様邸の面格子の取付け（取付け前後の写真）"],
@@ -93,7 +94,7 @@ const relatedGroups = [
   [["2026-11-12-okegawa-exterior-painting-cost"], ["exteriorService", "worksExterior", "paintPrice"]],
   [["2026-11-13-okegawa-roof-painting-cost"], ["roofService", "iwatsukiRoof", "paintPrice"]],
   [["2026-11-13-okegawa-balcony-waterproofing-cost"], ["exteriorService", "balconyPrep", "budgetExterior"]],
-  [["2026-11-13-okegawa-inner-window-cost"], ["windowService", "kumagaya", "shojiInner"]],
+  [["2026-11-13-okegawa-inner-window-cost"], ["windowService", "subsidyOkegawa", "shojiInner"]],
   [[
     "2026-11-29-year-end-washitsu-wall-fusuma", "2026-12-10-okegawa-washitsu-kyokabe-painting-start",
     "2026-12-13-washitsu-wall-topcoat-fusuma", "2026-12-14-okegawa-washitsu-kyokabe-fusuma-complete",
