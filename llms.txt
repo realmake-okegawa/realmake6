@@ -34,6 +34,7 @@
 - [できる工事の一覧と料金の目安](https://realmake-okegawa.github.io/realmake6/services/)
 - [外壁塗装](https://realmake-okegawa.github.io/realmake6/exterior-painting/)
 - [屋根塗装](https://realmake-okegawa.github.io/realmake6/roof-painting/)
+- [雨漏り修理・ベランダ防水](https://realmake-okegawa.github.io/realmake6/rain-leak-waterproofing/): 雨漏りは原因を調べて修理（費用は現地確認後にお見積り）。ベランダのトップコート66,000円〜（塗り替えと一緒なら22,000円〜）、FRP防水のやり直し110,000円〜（税込・2026年11月時点）
 - [内装リフォーム](https://realmake-okegawa.github.io/realmake6/interior-reform/)
 - [キッチンリフォーム](https://realmake-okegawa.github.io/realmake6/kitchen-reform/)
 - [トイレリフォーム](https://realmake-okegawa.github.io/realmake6/toilet-reform/)
