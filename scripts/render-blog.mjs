@@ -25,22 +25,22 @@ const relatedTargets = {
   windows: ["works/?type=windows#works-list", "窓まわり（内窓・網戸・面格子）の施工事例"],
   faq: ["faq/", "リフォーム・小さな工事のよくある質問"],
   home: ["works/?type=home#works-list", "小修繕の施工事例"],
-  toilet: ["services/toilet-reform/", "トイレリフォームについて"],
+  toilet: ["toilet-reform/", "トイレリフォームについて"],
   okegawa: ["area/okegawa/", "桶川市のリフォーム・外壁塗装"],
   budgetInterior: ["budget/#budget-interior", "工事ごとの予算の目安（内装・窓まわり）"],
-  windowService: ["services/window-reform/", "窓まわりの工事（網戸・障子・内窓・面格子）"],
+  windowService: ["window-reform/", "窓まわりの工事（網戸・障子・内窓・面格子）"],
   screenPickup: ["blog/2026-09-19-screen-replacement/", "網戸の取り外し・引き取りから張り替えまで対応した記録"],
   exteriorService: ["exterior-painting/", "桶川市の外壁塗装・外壁補修（症状・施工方法・料金目安）"],
   worksExterior: ["works/?type=exterior#works-list", "外壁・屋根塗装の施工事例（費用・工期つき）"],
   paintPrice: ["price/", "外壁塗装・屋根塗装の料金目安と、費用を知る3つの方法"],
   roofService: ["roof-painting/", "桶川市の屋根塗装・屋根修理（劣化症状・施工方法・料金目安）"],
   paintCost: ["blog/2026-11-12-okegawa-exterior-painting-cost/", "桶川市で外壁塗装をするといくら？費用の目安と金額が変わる理由"],
-  interiorService: ["services/interior-reform/", "桶川市周辺の内装リフォーム"],
+  interiorService: ["interior-reform/", "桶川市周辺の内装リフォーム"],
   iwatsukiRoof: ["works/saitama-iwatsuki-monier/", "モニエル瓦の屋根塗装の施工事例（さいたま市岩槻区）"],
   roofCost: ["blog/2026-11-13-okegawa-roof-painting-cost/", "桶川市で屋根塗装をするといくら？費用の目安と、塗装が必要な屋根"],
   balconyCost: ["blog/2026-11-13-okegawa-balcony-waterproofing-cost/", "桶川市でベランダ防水を頼むといくら？費用の目安と点検したいサイン"],
   balconyPrep: ["blog/2026-09-05-okegawa-balcony-waterproofing-prep/", "床が浮いていたベランダの、シートの撤去と下地処理の記録"],
-  innerService: ["services/inner-window/", "内窓の費用と施工写真・補助金の確認方法"],
+  innerService: ["inner-window/", "内窓の費用と施工写真・補助金の確認方法"],
   innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、2026年の国の補助金"],
   shojiInner: ["works/okegawa-shoji-style-inner-window/", "桶川市で障子風の内窓を取り付けた施工事例"],
   grilleCase: ["works/okegawa-kawatagaya-window-grille/", "桶川市川田谷の面格子の取付け写真と費用"],
@@ -54,11 +54,11 @@ const relatedTargets = {
   smallRepairs: ["small-repairs/", "住まいの小さな修理、どこに頼めばいい？困りごと別の相談先"],
   budgetExterior: ["budget/#budget-exterior", "工事ごとの予算の目安（外壁・屋根・ベランダ防水）"],
   servicesHub: ["services/", "できる工事の一覧と料金の目安"],
-  houseCleaning: ["services/house-cleaning/", "ハウスクリーニング（エアコン・キッチン・浴室・洗面所）"],
+  houseCleaning: ["house-cleaning/", "ハウスクリーニング（エアコン・キッチン・浴室・洗面所）"],
   budgetAll: ["budget/", "工事ごとの予算の目安"],
   worksAll: ["works/", "施工事例を見る"],
   ihCase: ["works/okegawa-ih-cooking-heater/", "桶川市でIHクッキングヒーターを取り替えた施工事例"],
-  kitchenService: ["services/kitchen-reform/", "桶川市周辺のキッチンリフォーム"],
+  kitchenService: ["kitchen-reform/", "桶川市周辺のキッチンリフォーム"],
   budgetWater: ["budget/#budget-water", "工事ごとの予算の目安（水まわり・設備）"],
   condensationInner: ["blog/2026-11-19-okegawa-window-condensation-inner-window/", "窓の結露・窓ぎわの寒さは、内窓で減らせる？理由と今日からできる対策"],
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
@@ -229,7 +229,7 @@ function header(relativePath) {
 }
 
 function footer(relativePath) {
-  return `  <footer class="sitefoot"><div class="wrap"><a href="${relativePath}index.html">ホーム</a><a href="${relativePath}exterior-painting/">外壁塗装</a><a href="${relativePath}roof-painting/">屋根塗装</a><a href="${relativePath}services/interior-reform/index.html">内装リフォーム</a><a href="${relativePath}services/window-reform/index.html">窓まわりの工事</a><a href="${relativePath}services/kitchen-reform/index.html">キッチンリフォーム</a><a href="${relativePath}services/toilet-reform/index.html">トイレリフォーム</a><a href="${relativePath}services/house-cleaning/index.html">ハウスクリーニング</a><a href="${relativePath}small-repairs/index.html">小さな修理</a><a href="${relativePath}services/index.html">工事の一覧</a><a href="${relativePath}works/index.html">施工事例</a><a href="${relativePath}company/index.html">代表・会社情報</a><a href="${relativePath}faq/index.html">FAQ</a><a href="${relativePath}area/okegawa/index.html">桶川市</a><div class="cp">Real Make（リアルメイク）／埼玉県桶川市上日出谷南2-1-19／090-1434-0189</div></div></footer>`;
+  return `  <footer class="sitefoot"><div class="wrap"><a href="${relativePath}index.html">ホーム</a><a href="${relativePath}exterior-painting/">外壁塗装</a><a href="${relativePath}roof-painting/">屋根塗装</a><a href="${relativePath}interior-reform/index.html">内装リフォーム</a><a href="${relativePath}window-reform/index.html">窓まわりの工事</a><a href="${relativePath}kitchen-reform/index.html">キッチンリフォーム</a><a href="${relativePath}toilet-reform/index.html">トイレリフォーム</a><a href="${relativePath}house-cleaning/index.html">ハウスクリーニング</a><a href="${relativePath}small-repairs/index.html">小さな修理</a><a href="${relativePath}services/index.html">工事の一覧</a><a href="${relativePath}works/index.html">施工事例</a><a href="${relativePath}company/index.html">代表・会社情報</a><a href="${relativePath}faq/index.html">FAQ</a><a href="${relativePath}area/okegawa/index.html">桶川市</a><div class="cp">Real Make（リアルメイク）／埼玉県桶川市上日出谷南2-1-19／090-1434-0189</div></div></footer>`;
 }
 
 function head({ title, description, canonical, relativePath, data, ogImage = defaultOgImage, type = "website" }) {
@@ -256,14 +256,14 @@ function homeCard(post) {
 }
 
 function articleContact(slug) {
-  if (slug === "2026-12-15-okegawa-ih-cooking-heater-replacement") return {"url": "services/kitchen-reform/#ih", "label": "IH交換の工事費と含まれる作業を見る", "desc": "「今のキッチンのまま、IHだけ交換できますか？」とお聞かせください。型番は分かる範囲で大丈夫です。"};
-  if (slug === "2026-12-03-year-end-house-cleaning") return {"url": "services/house-cleaning/#price", "label": "場所別のクリーニング料金を見る", "desc": "「浴室と換気扇をお願いしたい」など、気になる場所とご希望の時期をお知らせください。"};
-  if (slug === "2026-12-01-okegawa-window-security") return {"url": "services/window-reform/#contents", "label": "面格子など窓まわりの工事を見る", "desc": "「道路に面した窓の防犯が気になる」など、窓の場所と気になることからご相談ください。"};
+  if (slug === "2026-12-15-okegawa-ih-cooking-heater-replacement") return {"url": "kitchen-reform/#ih", "label": "IH交換の工事費と含まれる作業を見る", "desc": "「今のキッチンのまま、IHだけ交換できますか？」とお聞かせください。型番は分かる範囲で大丈夫です。"};
+  if (slug === "2026-12-03-year-end-house-cleaning") return {"url": "house-cleaning/#price", "label": "場所別のクリーニング料金を見る", "desc": "「浴室と換気扇をお願いしたい」など、気になる場所とご希望の時期をお知らせください。"};
+  if (slug === "2026-12-01-okegawa-window-security") return {"url": "window-reform/#contents", "label": "面格子など窓まわりの工事を見る", "desc": "「道路に面した窓の防犯が気になる」など、窓の場所と気になることからご相談ください。"};
   if (slug === "2026-10-09-kitamoto-window-shutter-box") return {"url": "works/kitamoto-shutter-box/", "label": "北本市の取付費用と工期を見る", "desc": "入居前の取付けをご希望の方は、お引っ越しの時期と、何階の窓かをお聞かせください。"};
   if (slug === "2026-09-21-toilet-holder-iron-bar") return {"url": "small-repairs/#sr-inside", "label": "ホルダーや棚の取付けについて見る", "desc": "「購入したペーパーホルダーを取り付けたい」など、品物と取付けたい場所をお知らせください。"};
-  if (slug === "2026-09-16-shoji-repapering") return {"url": "services/window-reform/#questions", "label": "障子1枚からの相談について見る", "desc": "「和室の障子が1枚だけ破れました」というご相談も承ります。まずは枚数と気になる箇所をお知らせください。"};
-  if (slug === "2026-09-11-okegawa-inner-window-window-grille-installation") return {"url": "services/window-reform/#estimate", "label": "内窓と面格子の費用を見る", "desc": "寒さが気になる部屋と、防犯が気になる窓。どちらもまとめてご相談いただけます。まずは『寝室に内窓、浴室に面格子を考えています』のようにお聞かせください。"};
-  if (slug === "2026-10-30-okegawa-shutters-inner-windows-kitamoto-screens") return {"url": "services/window-reform/#estimate", "label": "網戸と内窓の費用を見る", "desc": "網戸の破れや窓ぎわの寒さが気になるときは、気になる箇所をお知らせください。枚数がまだ分からなくてもご相談いただけます。"};
+  if (slug === "2026-09-16-shoji-repapering") return {"url": "window-reform/#questions", "label": "障子1枚からの相談について見る", "desc": "「和室の障子が1枚だけ破れました」というご相談も承ります。まずは枚数と気になる箇所をお知らせください。"};
+  if (slug === "2026-09-11-okegawa-inner-window-window-grille-installation") return {"url": "window-reform/#estimate", "label": "内窓と面格子の費用を見る", "desc": "寒さが気になる部屋と、防犯が気になる窓。どちらもまとめてご相談いただけます。まずは『寝室に内窓、浴室に面格子を考えています』のようにお聞かせください。"};
+  if (slug === "2026-10-30-okegawa-shutters-inner-windows-kitamoto-screens") return {"url": "window-reform/#estimate", "label": "網戸と内窓の費用を見る", "desc": "網戸の破れや窓ぎわの寒さが気になるときは、気になる箇所をお知らせください。枚数がまだ分からなくてもご相談いただけます。"};
   if ([
     "2026-12-21-snowy-cold-inner-window-consultation",
     "2026-12-08-rainy-days-indoor-drying-condensation-mold",
@@ -273,7 +273,7 @@ function articleContact(slug) {
     "2026-09-04-kumagaya-inner-window-opening",
     "2026-09-01-inner-window-installation-ten-windows",
     "2026-08-30-shoji-style-inner-window-installation"
-  ].includes(slug)) return {"url":"services/inner-window/#cases","label":"内窓の費用と施工写真を見る","desc":"窓ぎわの寒さや結露が気になるお部屋を教えてください。窓の寸法が分からなくてもご相談いただけます。"};
+  ].includes(slug)) return {"url":"inner-window/#cases","label":"内窓の費用と施工写真を見る","desc":"窓ぎわの寒さや結露が気になるお部屋を教えてください。窓の寸法が分からなくてもご相談いただけます。"};
   if ([
     "2026-12-23-year-end-screen-repair",
     "2026-11-11-okegawa-screen-repair-price",
@@ -281,11 +281,11 @@ function articleContact(slug) {
     "2026-10-21-screen-replacement-27",
     "2026-09-19-screen-replacement",
     "2026-06-10-screen-repair-1"
-  ].includes(slug)) return {"url":"services/window-reform/#estimate","label":"網戸の張り替え料金を見る","desc":"網戸1枚からご相談いただけます。枚数と、網の破れや開け閉めの具合をお聞かせください。"};
+  ].includes(slug)) return {"url":"window-reform/#estimate","label":"網戸の張り替え料金を見る","desc":"網戸1枚からご相談いただけます。枚数と、網の破れや開け閉めの具合をお聞かせください。"};
   if ([
     "2026-12-20-ageo-window-grille-installation",
     "2026-08-28-window-grille-research"
-  ].includes(slug)) return {"url":"services/window-reform/#estimate","label":"面格子の取り付け費用を見る","desc":"窓の横に配管や雨どいがある場合も、まずは窓まわりの様子をお聞かせください。写真はなくても大丈夫です。"};
+  ].includes(slug)) return {"url":"window-reform/#estimate","label":"面格子の取り付け費用を見る","desc":"窓の横に配管や雨どいがある場合も、まずは窓まわりの様子をお聞かせください。写真はなくても大丈夫です。"};
   if ([
     "2026-12-10-okegawa-washitsu-kyokabe-painting-start",
     "2026-11-29-year-end-washitsu-wall-fusuma",
@@ -362,7 +362,7 @@ function articleContact(slug) {
     "2026-08-23-glass-cutting-practice",
     "2026-08-07-inner-window-installation",
     "2026-07-02-cactus-flower-cleanup-1"
-  ].includes(slug)) return {url:"services/window-reform/#contents",label:"窓まわりの工事を見る",desc:generalDesc};
+  ].includes(slug)) return {url:"window-reform/#contents",label:"窓まわりの工事を見る",desc:generalDesc};
   if ([
     "2026-11-23-new-house-nameplate-installation",
     "2026-11-22-apartment-wood-frame-putty-painting",
