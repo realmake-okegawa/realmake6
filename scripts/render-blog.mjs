@@ -65,6 +65,7 @@ const relatedTargets = {
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
+  [["2026-12-26-air-conditioner-cleaning"], ["houseCleaning", "smallRepairs", "servicesHub"]],
   [["2026-12-24-new-year-painting-campaign"], ["exteriorService", "roofService", "worksExterior"]],
   [["2026-12-23-year-end-screen-repair"], ["screenCost", "screenPickup", "windowService"]],
   [["2026-12-22-astec-paint-direct-purchase"], ["exteriorService", "roofService", "paintPrice"]],
@@ -257,6 +258,7 @@ function homeCard(post) {
 }
 
 function articleContact(slug) {
+  if (slug === "2026-12-26-air-conditioner-cleaning") return {"url": "house-cleaning/#price", "label": "エアコンのクリーニング料金を見る", "desc": "「エアコンを1台だけ」でもご相談いただけます。台数と、付いているお部屋をお聞かせください。"};
   if (slug === "2026-12-15-okegawa-ih-cooking-heater-replacement") return {"url": "kitchen-reform/#ih", "label": "IH交換の工事費と含まれる作業を見る", "desc": "「今のキッチンのまま、IHだけ交換できますか？」とお聞かせください。型番は分かる範囲で大丈夫です。"};
   if (slug === "2026-12-03-year-end-house-cleaning") return {"url": "house-cleaning/#price", "label": "場所別のクリーニング料金を見る", "desc": "「浴室と換気扇をお願いしたい」など、気になる場所とご希望の時期をお知らせください。"};
   if (slug === "2026-12-01-okegawa-window-security") return {"url": "window-reform/#contents", "label": "面格子など窓まわりの工事を見る", "desc": "「道路に面した窓の防犯が気になる」など、窓の場所と気になることからご相談ください。"};
