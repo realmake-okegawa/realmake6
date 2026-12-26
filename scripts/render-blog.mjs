@@ -52,6 +52,7 @@ const relatedTargets = {
   clearCase: ["works/okegawa-kawatagaya-clear/", "桶川市川田谷で白い粉のつく外壁を塗り替えた例"],
   sealingCase: ["works/okegawa-kamogawa-bluegray/", "桶川市鴨川で外壁の目地を打ち替えた工程と写真"],
   photoEstimate: ["photo-estimate/", "外壁塗装の概算に必要な写真と図面"],
+  checkTable: ["check/", "住まいの「これ、大丈夫？」早見表（急ぐ症状・急がなくていい症状）"],
   smallRepairs: ["small-repairs/", "住まいの小さな修理、どこに頼めばいい？困りごと別の相談先"],
   budgetExterior: ["budget/#budget-exterior", "工事ごとの予算の目安（外壁・屋根・ベランダ防水）"],
   servicesHub: ["services/", "できる工事の一覧と料金の目安"],
@@ -65,6 +66,7 @@ const relatedTargets = {
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
+  [["2026-12-27-year-end-new-year-holiday"], ["checkTable", "smallRepairs", "servicesHub"]],
   [["2026-12-26-air-conditioner-cleaning"], ["houseCleaning", "smallRepairs", "servicesHub"]],
   [["2026-12-24-new-year-painting-campaign"], ["exteriorService", "roofService", "worksExterior"]],
   [["2026-12-23-year-end-screen-repair"], ["screenCost", "screenPickup", "windowService"]],
