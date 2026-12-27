@@ -29,7 +29,8 @@
 .rm-home :is(.quick-tools,.paint-tools) a:focus-visible {outline:3px solid #ffbf47; outline-offset:3px;box-shadow:0 0 0 3px #123654}
 @media(max-width:800px){
   .paint-tools .wrap {grid-template-columns:1fr; gap:20px}
-  .rm-home .hero.hero-c .quick-tools {gap:6px}
+  .rm-home .hero.hero-c .quick-tools {gap:14px; margin-top:18px}
+  body.rm-home .hero.hero-c .hero-content>.hero-check {margin-top:14px; padding:6px 0}
   .rm-home .quick-tools a {font-size:15px; gap:3px; padding:4px; letter-spacing:-.025em}
 }
 @media(max-width:359px){

@@ -5,6 +5,8 @@ import { fileURLToPath } from "node:url";
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const indexPath = path.join(root, "index.html");
 const postsPath = path.join(root, "blog-posts.json");
+// 手元の確認中だけアクセス解析を止める判定文。リンクではないので、検査の対象から外す。
+const analyticsGuard = String.raw`/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)`;
 const localOnlyUrlPattern = /(?:https?:\/\/)?(?:127\.0\.0\.1|localhost)(?::\d+)?|file:\/\//i;
 
 function findHtmlFiles(directory, files = []) {
@@ -42,7 +44,7 @@ const localRefs = [...html.matchAll(/(?:src|href)="([^"]+)"/g)]
 
 const missingHtmlRefs = [...new Set(localRefs.filter((ref) => !existsLocal(ref)))];
 const localOnlyUrls = findHtmlFiles(root)
-  .filter((filePath) => localOnlyUrlPattern.test(fs.readFileSync(filePath, "utf8")))
+  .filter((filePath) => localOnlyUrlPattern.test(fs.readFileSync(filePath, "utf8").replaceAll(analyticsGuard, "")))
   .map((filePath) => path.relative(root, filePath));
 
 const posts = JSON.parse(fs.readFileSync(postsPath, "utf8"));

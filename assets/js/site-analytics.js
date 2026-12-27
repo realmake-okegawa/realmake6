@@ -8,6 +8,14 @@
   gtag('js', new Date());
   gtag('config', 'G-PCG1M6JXX0');
 
+  // 年末年始の案内（assets/js/holiday-notice.js）を全ページで読み込む。1月5日以降は読み込まない。
+  var self = document.currentScript;
+  if (self && Date.now() < Date.parse('2027-01-05T00:00:00+09:00')) {
+    var holiday = document.createElement('script');
+    holiday.src = self.src.replace(/site-analytics\.js.*$/, 'holiday-notice.js');
+    document.head.appendChild(holiday);
+  }
+
   document.addEventListener('click', function (event) {
     var link = event.target && event.target.closest ? event.target.closest('a') : null;
     if (!link) return;
