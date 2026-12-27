@@ -1,5 +1,33 @@
 [
   {
+    "date": "2026-12-28",
+    "category": "現場ブログ",
+    "title": "窓の内側に面格子を取り付けました。防犯対策のご相談が増えています",
+    "body": [
+      "おはようございます☀\n今年も残りわずかですね！",
+      "そんな中、昨日は窓の内側に面格子の取付け工事を行いました💪🏼",
+      "最近は物騒な事件が多いので、面格子取付けのご相談が増えています！",
+      "弊社ではお客様が安心して生活して頂けるようにスピード対応を心がけております🫡\nお気軽にご相談ください😊"
+    ],
+    "images": [
+      {
+        "source": "assets/blog/2026-12-28-interior-window-grille-installation-1.jpg",
+        "alt": "縦長の窓の内側に取り付けた白い面格子を、斜めから見たところ",
+        "loading": "eager",
+        "src": "assets/optimized/blog/full/blog/2026-12-28-interior-window-grille-installation-1.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-28-interior-window-grille-installation-1.webp"
+      },
+      {
+        "source": "assets/blog/2026-12-28-interior-window-grille-installation-2.jpg",
+        "alt": "縦長の窓の内側に取り付けた白い面格子を、正面から見たところ",
+        "loading": "lazy",
+        "src": "assets/optimized/blog/full/blog/2026-12-28-interior-window-grille-installation-2.webp",
+        "thumbnail": "assets/optimized/blog/thumb/blog/2026-12-28-interior-window-grille-installation-2.webp"
+      }
+    ],
+    "slug": "2026-12-28-interior-window-grille-installation"
+  },
+  {
     "date": "2026-12-27",
     "category": "お知らせ",
     "title": "年末年始のお休みのお知らせ（12月30日〜1月4日）。LINEはお休み中も受け付けています",
