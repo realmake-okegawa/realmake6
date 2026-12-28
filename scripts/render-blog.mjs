@@ -45,6 +45,7 @@ const relatedTargets = {
   innerCost: ["blog/2026-11-13-okegawa-inner-window-cost/", "桶川市で内窓を付けるといくら？費用の例と、使える補助金"],
   shojiInner: ["works/okegawa-shoji-style-inner-window/", "桶川市で障子風の内窓を取り付けた施工事例"],
   grilleCase: ["works/okegawa-kawatagaya-window-grille/", "桶川市川田谷の面格子の取付け写真と費用"],
+  ageoInsideGrille: ["works/ageo-inside-window-grille/", "この工事の施工事例（内側に付けた理由・工賃・作業時間）"],
   ageoGrille: ["works/ageo-window-grille/", "上尾市T様邸の面格子の取付け（取付け前後の写真）"],
   shutterCase: ["works/kitamoto-shutter-box/", "北本市の防犯対策（2階の窓4か所にシャッターボックスを設置）"],
   screenCost: ["blog/2026-11-11-okegawa-screen-repair-price/", "網戸1枚の張り替え料金と頼み方"],
@@ -66,7 +67,7 @@ const relatedTargets = {
   washitsuCase: ["works/okegawa-washitsu-kyokabe-fusuma/", "桶川市で和室の京壁を塗装し、ふすまを張り替えた施工事例"],
 };
 const relatedGroups = [
-  [["2026-12-28-interior-window-grille-installation"], ["grilleCase", "ageoGrille", "windowService"]],
+  [["2026-12-28-interior-window-grille-installation"], ["ageoInsideGrille", "ageoGrille", "grilleCase"]],
   [["2026-12-27-year-end-new-year-holiday"], ["checkTable", "smallRepairs", "servicesHub"]],
   [["2026-12-26-air-conditioner-cleaning"], ["houseCleaning", "smallRepairs", "servicesHub"]],
   [["2026-12-24-new-year-painting-campaign"], ["exteriorService", "roofService", "worksExterior"]],
