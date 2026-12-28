@@ -29,10 +29,24 @@
 .rm-home :is(.quick-tools,.paint-tools) a:focus-visible {outline:3px solid #ffbf47; outline-offset:3px;box-shadow:0 0 0 3px #123654}
 @media(max-width:800px){
   .paint-tools .wrap {grid-template-columns:1fr; gap:20px}
-  .rm-home .hero.hero-c .quick-tools {gap:14px; margin-top:18px}
-  body.rm-home .hero.hero-c .hero-content>.hero-check {margin-top:14px; padding:6px 0}
+  .rm-home .hero.hero-c .quick-tools {gap:14px; margin-top:12px}
+  body.rm-home .hero.hero-c .hero-content>.hero-check {margin-top:4px; padding:6px 0}
   .rm-home .quick-tools a {font-size:15px; gap:3px; padding:4px; letter-spacing:-.025em}
 }
 @media(max-width:359px){
   .rm-home .hero.hero-c .quick-tools {grid-template-columns:1fr}
+}
+/* スマホの最初の画面で、2つのボタンが下の固定ボタンに隠れないように、上の余白を詰める */
+@media(max-width:700px){
+  body.rm-home .hero.hero-c .hero-content {padding-top:16px}
+  body.rm-home .hero.hero-c .hero-content>p.hero-lead {margin-top:10px}
+}
+/* 幅360px前後：早見表のリンクを1行に収める */
+@media(min-width:360px) and (max-width:374px){
+  body.rm-home .hero.hero-c .hero-content>.hero-check {letter-spacing:-.03em}
+  .rm-home .hero.hero-c .quick-tools {margin-top:6px}
+}
+/* 幅320px前後：早見表のリンクが途中で切れないように、次の画面へ送る */
+@media(max-width:359px){
+  body.rm-home .hero.hero-c .hero-content>.hero-check {margin-top:28px}
 }
