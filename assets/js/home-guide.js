@@ -27,6 +27,11 @@
     toilet: { href: './toilet-reform/', title: 'トイレリフォーム', text: '便器の交換から、壁や床、手すりの設置まで。' },
     toiletCost: { href: './toilet-reform/#estimate', title: 'トイレリフォームの費用の確認ポイント', text: '費用が決まる要素と、見積りで確認することをまとめています。' },
     innerWindow: { href: './inner-window/', title: '内窓の費用と結露対策', text: '桶川市と熊谷市の取付け例を写真と工事費で比較できます。' },
+    security: { href: './window-reform/#security', title: '面格子の費用と取付け方法', text: '室内側と屋外側、上尾市の２つの例を比べられます。' },
+    grilleCase: { href: './works/okegawa-kawatagaya-window-grille/', title: '桶川市での面格子の工事費', text: '製品代を含む金額と、現場の写真を確認できます。' },
+    firstRoom: { href: './inner-window/#first-room', title: '内窓を１か所から始めるなら', text: '寝室の結露やリビングの冷えに合わせて考えます。' },
+    chooseVendor: { href: './how-to-choose/', title: 'リフォーム会社の選び方', text: '見積りを比べるときの確認ポイントを紹介します。' },
+    windowMenu: { href: './window-reform/#contents', title: '網戸・ガラスの工事', text: '窓まわりの工事内容と相談方法を確認できます。' },
     worksWindows: { href: './works/?type=windows#works-list', title: '窓まわりの施工事例', text: '内窓・網戸・面格子などの工事を掲載しています。' },
     kumagaya: { href: './works/kumagaya-inner-window/', title: '内窓19ヶ所の施工事例', text: '工事費約200万円のうち、約70万円に補助金を活用した例です。' },
     worksHome: { href: './works/?type=home#works-list', title: '小さな修理の施工事例', text: '障子の張り替え、ポスト交換、トイレの小物の取付けなど。' },
@@ -37,7 +42,9 @@
   };
 
   var EXAMPLES = {
-    windows: '「桶川市です。網戸1枚交換したいです」',
+    cold: '「寝室の窓が朝になると結露します。内窓１か所の費用を知りたいです」',
+    security: '「浴室の窓に面格子を付けられますか？」',
+    windows: '「網戸やガラスの交換について相談したいです」',
     small: '「桶川市です。トイレットペーパーホルダーを付け替えたいです」',
     unknown: '「北本市です。外壁にひびがあるのですが、何の工事が必要か分かりません」',
     interior: '「桶川市です。和室の壁紙を張り替えたいです」',
@@ -71,12 +78,13 @@
         vendor: ['kitchen', 'toilet', 'reviews'],
         nosales: ['kitchen', 'toilet', 'reason']
       }[q3] || ['kitchen', 'toilet', 'faq'];
-    } else if (q1 === 'windows') {
-      cards = {
-        cost: ['budgetInterior', 'innerWindow', 'worksWindows'],
-        vendor: ['worksWindows', 'innerWindow', 'reviews']
-      }[q3] || ['worksWindows', 'innerWindow', 'faq'];
-      contact = 'primary';
+    } else if (q1 === 'cold' || q1 === 'security' || q1 === 'windows') {
+      cards = q1 === 'cold' ? ['innerWindow', 'firstRoom', 'worksWindows']
+        : q1 === 'security' ? ['security', 'grilleCase', 'worksWindows']
+        : ['windowMenu', 'budgetInterior', 'worksWindows'];
+      if (q1 === 'windows' && q3 === 'cost') cards = ['budgetInterior', 'windowMenu', 'worksWindows'];
+      if (q3 === 'vendor') cards = ['chooseVendor', cards[0], 'reviews'];
+      if (q3 === 'consult' || q2 === 'asap') contact = 'primary';
     } else if (q1 === 'small') {
       messages.push('小さなことでも大丈夫です。まずは困っていることを教えてください。');
       cards = q3 === 'vendor' ? ['worksHome', 'reviews', 'company'] : q3 === 'cost' ? ['budget', 'worksHome'] : ['worksHome'];
@@ -111,9 +119,12 @@
   }
 
   function keepInView() {
-    var top = root.getBoundingClientRect().top;
-    if (top < 0 || top > window.innerHeight * 0.6) {
-      root.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    var panel = root.querySelector('.guide-panel');
+    var top = panel.getBoundingClientRect().top;
+    var header = document.querySelector('header');
+    var offset = header && ['sticky','fixed'].includes(getComputedStyle(header).position) ? header.offsetHeight + 12 : 12;
+    if (top < offset || top > window.innerHeight * 0.28) {
+      window.scrollBy({ top: top - offset, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth' });
     }
   }
 
@@ -189,6 +200,9 @@
       answers[key] = choice.getAttribute('data-guide-answer');
       if (!started) { started = true; track('guide_start'); }
       track('guide_answer', { guide_question: key, guide_answer: answers[key] });
+      // First arrival per run. Backtracking does not count as another arrival.
+      if (index === 0 && !answers.q2) track('guide_step_2_view');
+      if (index === 1 && !answers.q3) track('guide_step_3_view');
       if (index === steps.length - 1) renderResult();
       show(index + 1);
       keepInView();
@@ -196,7 +210,7 @@
     }
     if (event.target.closest('[data-guide-back]')) {
       var current = steps.findIndex(function (s) { return !s.hidden; });
-      if (current > 0) show(current - 1);
+      if (current > 0) { show(current - 1); keepInView(); }
       return;
     }
     if (event.target.closest('[data-guide-restart]')) {

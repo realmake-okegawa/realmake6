@@ -82,3 +82,11 @@
 .rm-home .home-guide .guide-contact-line{background:var(--action)}
 .rm-home .home-guide .guide-contact-line:hover,
 .rm-home .home-guide .guide-contact-line:focus-visible{background:var(--action-hover)}
+
+/* 最初の質問だけ、スマホでも選択肢を２列にまとめる */
+@media (max-width: 700px) {
+  .home-guide [data-guide-step="q1"] .guide-choices {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .home-guide [data-guide-step="q1"] .guide-choice {flex-direction:column;justify-content:center;text-align:center;gap:4px;padding:8px 2px;min-height:70px;font-size:clamp(16px,4.5vw,18px);text-wrap:balance}
+  .home-guide [data-guide-step="q1"] .guide-choice span[aria-hidden] {font-size:20px}
+}
+.rm-home #home-guide {scroll-margin-top:44px}
